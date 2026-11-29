@@ -7,16 +7,16 @@ Im Mittelpunkt steht das Kind; alles andere hängt an ihm oder am Lehrplan.
 | Objekt | Wichtige Felder | Hinweis |
 | --- | --- | --- |
 | Kind | Anzeigename oder Kürzel, Bundesland, Schulform, Klasse, Schuljahr, Schule (frei), Notiz, Status aktiv oder archiviert | Der Klarname ist nicht nötig; ein Kürzel genügt |
-| Lerngruppe | Name, Farbe, zugeordnete Kinder | Ein Kind kann in mehreren Gruppen sein |
+| Lerngruppe | Name, zugeordnete Kinder | Ein Kind kann in mehreren Gruppen sein |
 | Fachbelegung | Kind, Fach, betreut seit, Zielnote (optional) | Legt fest, welche Fächer beim Kind erscheinen |
 | Lernziel (aus dem Paket) | Kennung, Titel, Beschreibung, Stufe, Bereich, Quelle | Nur lesbar, kommt aus dem Lehrplan-Paket |
 | Eigenes Lernziel | Titel, Beschreibung, Fach, Kind oder „für alle“ | Für Lücken, die im Lehrplan so nicht stehen |
 | Lernstand | Kind, Lernziel, Stufe des Könnens, Datum, Notiz | Genau ein aktueller Stand je Kind und Lernziel |
 | Lernstands-Verlauf | Lernstand, alter Wert, neuer Wert, Datum | Wird bei jeder Änderung automatisch geschrieben |
 | Note | Kind, Fach, Wert, Tendenz, Art, Datum, Gewicht, Kommentar | Art: Klassenarbeit, Test, mündlich, Zeugnis, Sonstiges |
-| Stunde | Kind oder Gruppe, Datum, Dauer, Fach, verknüpfte Lernziele, Notiz, Hausaufgabe | Verknüpfte Lernziele lassen sich direkt aus der Stunde bewerten |
-| Notiz | Kind, Text, Datum, optional Bezug auf Fach | Freier Kommentar ohne Stunde oder Note |
-| Einstellungen | Sprache, Farbmodus, letzte Sicherung, installierte Paket-Versionen | Einmal pro Gerät |
+| Stunde | Kind, Datum, Dauer, Fach, verknüpfte Lernziele, Notiz, Hausaufgabe | Verknüpfte Lernziele lassen sich direkt aus der Stunde bewerten; Gruppenstunden folgen später |
+| Notiz | Kind, Art (Notiz oder Einschätzung), Text, Datum, optional Bezug auf Fach | Freier Kommentar ohne Stunde oder Note; die Einschätzung ersetzt Noten in den Klassen 1 und 2 |
+| Einstellungen | Farbmodus, Zeitpunkt der letzten Sicherung, gesehene Hinweise | Einmal pro Gerät |
 
 ```mermaid
 erDiagram
@@ -67,8 +67,8 @@ Die Stufen sind zusätzlich mit Symbol und Text gekennzeichnet, damit sie nicht 
 | Auswertung | Darstellung | Wo |
 | --- | --- | --- |
 | Notenverlauf je Fach | Liniendiagramm über die Zeit, beste Note oben | Kind, Reiter Noten |
-| Durchschnitt je Fach | Zahl mit Trendpfeil gegenüber dem Halbjahr davor | Kind, Übersicht |
+| Durchschnitt je Fach | Zahl mit Vergleich zum Halbjahr davor | Kind, Übersicht |
 | Fortschritt je Fach und Bereich | Gestapelter Balken | Kind, Reiter Lehrplan |
 | Zuletzt bearbeitete Lernziele | Liste mit Datum und Stand | Kind, Übersicht |
 | Zeitleiste | Stunden, Noten, Notizen und Standsänderungen in zeitlicher Folge | Kind, Reiter Verlauf |
-| Wer braucht Aufmerksamkeit? | Kinder ohne Stunde seit vier Wochen oder mit fallendem Notentrend | Startseite |
+| Wer braucht Aufmerksamkeit? | Kinder ohne Stunde seit mehr als vier Wochen oder mit drei Noten in Folge, die jedes Mal schlechter wurden | Startseite |

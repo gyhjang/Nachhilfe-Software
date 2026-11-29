@@ -37,7 +37,7 @@ Nur der Datenzugriff berührt den Speicher; die Sicherungsdatei ist der einzige 
 | Tests | Vitest, Testing Library, Playwright | Logik, Bausteine und ganze Abläufe im echten Browser |
 | Auslieferung | GitHub Pages über GitHub Actions | Kostenlos, jede Änderung im Hauptzweig wird automatisch veröffentlicht |
 
-Der Bau verwendet die jeweils aktuellen stabilen Versionen und prüft sie beim Einrichten.
+Die genauen Versionen stehen in `package.json`. Die laufende App hat keine bekannten Sicherheitslücken in ihren Abhängigkeiten (`npm audit --omit=dev`); vier Meldungen mittlerer Stufe betreffen nur Werkzeuge für den Bau.
 
 ## Schichten
 
@@ -63,8 +63,12 @@ Die Lehrplan-Pakete liegen als Dateien neben der App und werden erst geladen, we
 | `docs/` | Konzept, Architektur, Datenmodell, Lehrplan-Format, Datenschutz, Fahrplan |
 | `curricula/de-nw/` | Lehrplan-Paket Nordrhein-Westfalen |
 | `curricula/schema/` | Formatbeschreibung der Pakete |
-| `src/` | Programmcode der App |
-| `tests/` und `e2e/` | Automatische Tests |
+| `src/domain/` | Fachlogik: Noten, Fortschritt, Hinweise, Bericht, Zeitleiste, Datum |
+| `src/data/` | Datenstrukturen, Datenbank, Datenzugriff, Sicherungsdatei, Beispieldaten |
+| `src/curriculum/` | Format, Regeln und Lader der Lehrplan-Pakete |
+| `src/pages/`, `src/components/` | Bildschirme und Bausteine der Oberfläche |
+| `src/i18n/de.ts` | Alle Texte der Oberfläche |
+| `src/**/*.test.ts` und `e2e/` | Automatische Tests: Logik und Bausteine neben dem Code, Abläufe im Browser unter `e2e/` |
 | `scripts/` | Prüfskript für Lehrplan-Pakete |
 | `.github/` | Vorlagen für Fehlerberichte, Wünsche und Lehrplan-Beiträge, automatische Prüfungen |
 

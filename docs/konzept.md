@@ -54,7 +54,7 @@ Ein typischer Umfang sind 3 bis 30 Kinder pro Person. Die App muss mit einigen h
 | Bereich | Version 1 | Später |
 | --- | --- | --- |
 | Kinder | Anlegen, bearbeiten, archivieren, löschen; Name oder Kürzel, Schulform, Klasse, betreute Fächer, freie Notiz; Suche und Filter | Foto, Kontaktdaten der Eltern, Schuljahreswechsel mit einem Klick |
-| Lerngruppen | Kinder in Gruppen ordnen (z. B. „Dienstag 16 Uhr“), Gruppe als Filter | Gruppenstunden mit gemeinsamer Notiz |
+| Lerngruppen | Kinder in Gruppen ordnen (z. B. „Dienstag 16 Uhr“), Gruppe als Filter | Gruppenstunden mit gemeinsamer Notiz, Farben |
 | Lehrplan | NRW-Paket für Grundschule, Realschule, Gymnasium; Lehrplan durchsuchen; eigene Lernziele je Kind ergänzen | Weitere Bundesländer, weitere Schulformen, Oberstufe |
 | Fortschritt | Stand je Lernziel in vier Stufen, Datum und Notiz, Verlauf der Änderungen, Fortschrittsbalken je Fach und Bereich | Lernziele als „aktueller Schwerpunkt“ planen, Wiedervorlage |
 | Noten | Noten 1 bis 6 mit Tendenz, Art (Klassenarbeit, Test, mündlich, Zeugnis), Datum, Gewicht, Kommentar; Verlauf und Durchschnitt je Fach | Punkte 0 bis 15, eigene Notenskalen |

@@ -2,7 +2,7 @@
 
 **Open-Source-Lernbegleitung für Nachhilfe.** Lernspur zeigt den Lehrplan eines Kindes als Liste von Lernzielen und hält fest, was das Kind davon schon kann, welche Noten es hat und was in den Stunden aufgefallen ist. Die App läuft im Browser, ohne Konto und ohne Server. Alle Daten bleiben auf dem eigenen Gerät.
 
-> **Stand:** Konzept und Grundgerüst stehen (Phase 1 von 12), die Funktionen werden gerade gebaut. Die App ist noch nicht nutzbar. Den Fortschritt zeigt der [Fahrplan](docs/fahrplan.md).
+> **Stand:** Version 0.1.0 ist gebaut und geprüft: alle Funktionen der Tabelle unten sind vorhanden. Die Lernziele für Gymnasium Mathematik und Englisch sind noch nicht gegen die amtlichen Lehrpläne gegengelesen, siehe [Prüfprotokoll](docs/lehrplan-pruefung.md). Vor dem Einsatz mit echten Kindern bitte das [Handbuch](docs/handbuch.md) und die Seite zum [Datenschutz](docs/datenschutz.md) lesen.
 
 ## Für wen ist das?
 
@@ -16,7 +16,7 @@ Die Kinder kommen aus verschiedenen Schulen, Schulformen und Klassen, und jedes 
 | --- | --- |
 | Kinder | Anlegen mit Schulform, Klasse und betreuten Fächern; Gruppen; archivieren und vollständig löschen |
 | Lehrplan | Lernziele für Grundschule, Realschule und Gymnasium in Nordrhein-Westfalen; eigene Lernziele ergänzen |
-| Lernstand | Stand je Lernziel in vier Stufen (offen, angefangen, mit Hilfe, sicher) mit Verlauf und Fortschrittsbalken |
+| Lernstand | Stand je Lernziel in vier Stufen (offen, angefangen, mit Hilfe, sicher) mit Notiz, Verlauf und Fortschrittsbalken |
 | Noten | Noten 1 bis 6 mit Tendenz, Gewicht und Kommentar; Durchschnitt und Verlauf je Fach |
 | Stunden | Stunde mit Datum, bearbeiteten Lernzielen, Notiz und Hausaufgabe |
 | Bericht | Lernstandsbericht für Eltern, druckbar und als PDF |
@@ -62,8 +62,10 @@ Mehr dazu in der [Architektur](docs/architektur.md).
 
 | Seite | Inhalt |
 | --- | --- |
+| [Handbuch](docs/handbuch.md) | Die App Schritt für Schritt benutzen |
 | [Konzept](docs/konzept.md) | Ziele, Zielgruppe, Funktionsumfang, Oberfläche, Risiken |
 | [Lehrplan-Format](docs/lehrplan.md) | Aufbau der Lehrplan-Pakete, Fächer in NRW, Regeln, Quellen |
+| [Prüfprotokoll](docs/lehrplan-pruefung.md) | Welche Lehrplan-Dateien gegen die amtliche Quelle gelesen sind |
 | [Datenmodell](docs/datenmodell.md) | Objekte, Lernstand, Noten, Auswertungen |
 | [Architektur](docs/architektur.md) | Technik, Schichten, Sicherung, Qualitätssicherung |
 | [Datenschutz](docs/datenschutz.md) | Was die App sicherstellt und was bei den Nutzern bleibt |

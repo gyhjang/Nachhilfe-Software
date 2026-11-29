@@ -16,7 +16,13 @@ Version 1 entsteht in zwölf Phasen; jede endet mit grünen Prüfungen und einem
 - [x] 9. Startseite und Bericht
 - [x] 10. Sicherung
 - [x] 11. Feinschliff
-- [ ] 12. Dokumentation und Abnahme
+- [x] 12. Dokumentation und Abnahme
+
+## Offen nach Version 0.1
+
+- Gymnasium Mathematik und Englisch gegen die amtlichen Kernlehrpläne lesen (siehe [Prüfprotokoll](lehrplan-pruefung.md)).
+- Jedes Kernfach von einer Lehrkraft gegenlesen lassen.
+- Noten, Stunden und Notizen nachträglich bearbeiten.
 
 ## Phasen
 
