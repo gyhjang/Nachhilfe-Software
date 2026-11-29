@@ -1,0 +1,35 @@
+{
+  "id": "de-nw.rs.kunst",
+  "packageId": "de-nw",
+  "schoolType": "realschule",
+  "subject": "kunst",
+  "name": "Kunst",
+  "source": {
+    "title": "Lehrplannavigator NRW, Realschule",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "siehe Lehrplannavigator"
+  },
+  "review": {
+    "status": "offen",
+    "note": "Gerüst ohne Lernziele. Die Stufen sind Klassenbänder und keine amtliche Gliederung."
+  },
+  "stages": [
+    {
+      "id": "klasse-5-6",
+      "name": "Klassen 5 und 6",
+      "grades": [5, 6]
+    },
+    {
+      "id": "klasse-7-8",
+      "name": "Klassen 7 und 8",
+      "grades": [7, 8]
+    },
+    {
+      "id": "klasse-9-10",
+      "name": "Klassen 9 und 10",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [],
+  "goals": []
+}

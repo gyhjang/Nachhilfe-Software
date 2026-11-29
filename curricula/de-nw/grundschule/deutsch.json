@@ -1,0 +1,529 @@
+{
+  "id": "de-nw.gs.deutsch",
+  "packageId": "de-nw",
+  "schoolType": "grundschule",
+  "subject": "deutsch",
+  "name": "Deutsch",
+  "source": {
+    "title": "Lehrplan Deutsch für die Primarstufe in Nordrhein-Westfalen (Heft 2012)",
+    "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_d_einzeldatei_2021_08_02.pdf",
+    "officialVersion": "Runderlass vom 01.07.2021"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Bereiche und Lernziele gegen den amtlichen Lehrplan gelesen.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "schuleingangsphase",
+      "name": "Schuleingangsphase (Klassen 1 und 2)",
+      "grades": [1, 2]
+    },
+    {
+      "id": "klasse-4",
+      "name": "Ende der Klasse 4 (Klassen 3 und 4)",
+      "grades": [3, 4]
+    }
+  ],
+  "areas": [
+    {
+      "id": "sprechen-und-zuhoeren",
+      "name": "Sprechen und Zuhören"
+    },
+    {
+      "id": "schreiben",
+      "name": "Schreiben"
+    },
+    {
+      "id": "lesen",
+      "name": "Lesen – mit Texten und Medien umgehen"
+    },
+    {
+      "id": "sprache-untersuchen",
+      "name": "Sprache und Sprachgebrauch untersuchen"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.001",
+      "title": "Kann ein Anliegen verständlich und passend zur Situation vortragen",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.002",
+      "title": "Kann vereinbarte Gesprächsregeln einhalten",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.003",
+      "title": "Kann von Erlebnissen zusammenhängend erzählen",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.004",
+      "title": "Kann eine Geschichte nacherzählen und weitererzählen",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.005",
+      "title": "Kann Gefühle benennen",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.006",
+      "title": "Kann beim Zuhören einzelne Informationen heraushören",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.007",
+      "title": "Kann nachfragen, wenn etwas nicht verstanden wurde",
+      "stage": "schuleingangsphase",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.001",
+      "title": "Kann flüssig und gut lesbar in Druckschrift schreiben",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.002",
+      "title": "Kann den Stift sicher halten",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.003",
+      "title": "Kann Ideen für einen Text sammeln",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.004",
+      "title": "Kann mit einer Planungshilfe einen kurzen Text schreiben",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.005",
+      "title": "Kann lautgetreu schreiben",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.006",
+      "title": "Kann eigene Erlebnisse und Gefühle aufschreiben",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.007",
+      "title": "Kann mit Anleitung digitale Schreibwerkzeuge nutzen",
+      "stage": "schuleingangsphase",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.001",
+      "title": "Kann geübte Wörter und Silben auf einen Blick erkennen",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.002",
+      "title": "Kann einfache Texte selbstständig erlesen",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.003",
+      "title": "Kann einzelne Informationen in einem Text finden",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.004",
+      "title": "Kann aus Überschrift und Bildern eine Erwartung an den Text ableiten",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.005",
+      "title": "Kann Kinderbücher lesen und eigene Eindrücke beschreiben",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.006",
+      "title": "Kann Erzähltexte und Sachtexte unterscheiden",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.007",
+      "title": "Kann die eigene Sicht auf einen Text äußern",
+      "stage": "schuleingangsphase",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.001",
+      "title": "Kann erkennen, wenn eine Verständigung nicht gelingt",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.002",
+      "title": "Kann Mimik und Gestik deuten und selbst einsetzen",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.003",
+      "title": "Kann Buchstaben, Silben, Wörter und Sätze unterscheiden",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.004",
+      "title": "Kann Wörter grob nach Wortarten ordnen",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.005",
+      "title": "Kann Satzarten unterscheiden",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.006",
+      "title": "Kann Wörter zu einem Thema sammeln",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.007",
+      "title": "Kann spielerisch mit Sprache umgehen",
+      "stage": "schuleingangsphase",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.008",
+      "title": "Kann auf Beiträge anderer eingehen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.009",
+      "title": "Kann Gespräche mitgestalten und einschätzen, wie sie gelungen sind",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.010",
+      "title": "Kann die eigene Meinung begründet vertreten",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.011",
+      "title": "Kann Texte betont vorlesen und frei vortragen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.012",
+      "title": "Kann im Rollenspiel passend zur Rolle sprechen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.013",
+      "title": "Kann gezielt zuhören und dafür passende Strategien wählen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.014",
+      "title": "Kann die Sicht anderer in Gesprächen berücksichtigen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprechen-und-zuhoeren.015",
+      "title": "Kann Lernergebnisse mit Fachbegriffen vorstellen",
+      "stage": "klasse-4",
+      "area": "sprechen-und-zuhoeren",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprechen und Zuhören",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.008",
+      "title": "Kann flüssig in einer verbundenen Handschrift schreiben",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.009",
+      "title": "Kann einen Text planen und dafür eine passende Schreibstrategie wählen",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.010",
+      "title": "Kann einen Text anhand von Kriterien überarbeiten",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.011",
+      "title": "Kann in einer Schreibkonferenz hilfreiche Rückmeldung geben",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.012",
+      "title": "Kann einen Text für eine digitale Veröffentlichung gestalten",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.013",
+      "title": "Kann wichtige Rechtschreibregeln anwenden",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.014",
+      "title": "Kann Rechtschreibstrategien nutzen und im Wörterbuch nachschlagen",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.schreiben.015",
+      "title": "Kann Texte für verschiedene Zwecke schreiben",
+      "stage": "klasse-4",
+      "area": "schreiben",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Schreiben",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.008",
+      "title": "Kann auch längere Texte flüssig lesen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.009",
+      "title": "Kann den Inhalt eines Textes im Ganzen wiedergeben",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.010",
+      "title": "Kann Lesestrategien nutzen, um einen Text zu erschließen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.011",
+      "title": "Kann Figuren und Handlung einer Geschichte untersuchen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.012",
+      "title": "Kann Aufbau und Zweck eines Sachtextes erklären",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.013",
+      "title": "Kann digitale Quellen prüfen und einschätzen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.014",
+      "title": "Kann Bücher und Medien begründet auswählen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.lesen.015",
+      "title": "Kann das eigene Textverständnis mit dem anderer vergleichen",
+      "stage": "klasse-4",
+      "area": "lesen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Lesen – mit Texten und Medien umgehen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.008",
+      "title": "Kann Sprache, Mimik und Gestik bewusst zusammen einsetzen",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.009",
+      "title": "Kann die Wirkung sprachlicher Mittel beschreiben",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.010",
+      "title": "Kann Satzglieder bestimmen und umstellen",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.011",
+      "title": "Kann zusammengesetzte und abgeleitete Wörter erkennen",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.012",
+      "title": "Kann Schreibweisen durch Ableiten und Vergleichen herleiten",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.013",
+      "title": "Kann grammatische Fachbegriffe richtig verwenden",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.014",
+      "title": "Kann Deutsch mit anderen Sprachen vergleichen",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.deutsch.sprache-untersuchen.015",
+      "title": "Kann Alltagssprache und Bildungssprache unterscheiden",
+      "stage": "klasse-4",
+      "area": "sprache-untersuchen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprache und Sprachgebrauch untersuchen",
+      "status": "aktiv"
+    }
+  ]
+}

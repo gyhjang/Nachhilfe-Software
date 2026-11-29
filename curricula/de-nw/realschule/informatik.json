@@ -1,0 +1,25 @@
+{
+  "id": "de-nw.rs.informatik",
+  "packageId": "de-nw",
+  "schoolType": "realschule",
+  "subject": "informatik",
+  "name": "Informatik",
+  "source": {
+    "title": "Lehrplannavigator NRW, Realschule",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "siehe Lehrplannavigator"
+  },
+  "review": {
+    "status": "offen",
+    "note": "Gerüst ohne Lernziele. Die Stufen sind Klassenbänder und keine amtliche Gliederung."
+  },
+  "stages": [
+    {
+      "id": "klasse-5-6",
+      "name": "Klassen 5 und 6",
+      "grades": [5, 6]
+    }
+  ],
+  "areas": [],
+  "goals": []
+}

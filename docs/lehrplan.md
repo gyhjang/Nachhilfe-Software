@@ -17,7 +17,7 @@ flowchart TD
 
 Ein neues Bundesland oder Fach ergänzt nur Einträge auf diesen Ebenen; am Programm ändert sich nichts.
 
-Die Ebene „Stufe“ folgt den amtlichen Vorgaben. Die NRW-Kernlehrpläne legen Erwartungen nicht pro Klasse fest, sondern zum Ende von Abschnitten. Im [Kernlehrplan Englisch für das Gymnasium](https://www.schulentwicklung.nrw.de/lehrplaene/lehrplan/199/g9_e_klp_%203417_2019_06_23.pdf) sind das das Ende der Erprobungsstufe und danach zwei Stufen bis zum Ende der Sekundarstufe I. Lernspur zeigt einem Kind die Stufe, in der seine Klasse liegt, und auf Wunsch die Stufen davor.
+Die Ebene „Stufe“ folgt den amtlichen Vorgaben. Die NRW-Kernlehrpläne legen Erwartungen nicht pro Klasse fest, sondern zum Ende von Abschnitten. Im Kernlehrplan Deutsch für das Gymnasium (Heft 3409, siehe [BASS-Übersicht](https://bass.schule.nrw/Inhalt/18579.htm)) sind das das Ende der Erprobungsstufe und danach eine erste und eine zweite Stufe bis zum Ende der Sekundarstufe I. Lernspur zeigt einem Kind die Stufe, in der seine Klasse liegt, und auf Wunsch die Stufen davor.
 
 ## Fächer in Nordrhein-Westfalen
 
@@ -36,7 +36,7 @@ Alle Fächer der drei Schulformen sind von Anfang an auswählbar, aber nicht all
 | Tiefe | Fächer | Inhalt |
 | --- | --- | --- |
 | Voll ausgearbeitet | Deutsch, Mathematik, Englisch in allen drei Schulformen | Stufen, Bereiche und einzelne Lernziele |
-| Gerüst | Alle übrigen Fächer | Stufen und Bereiche; Lernziele ergänzt man selbst oder sie kommen später als Beitrag |
+| Gerüst | Alle übrigen Fächer | Fach und Klassenbänder; Bereiche und Lernziele ergänzt man selbst oder sie kommen später als Beitrag |
 
 Der Grund ist Qualität: Ein vollständiger Satz Lernziele für alle Fächer umfasst mehrere tausend Einträge, und ein falsches Lernziel schadet mehr als ein fehlendes. Nachhilfe dreht sich außerdem meist um die drei Kernfächer.
 
@@ -46,6 +46,7 @@ Der Grund ist Qualität: Ein vollständiger Satz Lernziele für alle Fächer umf
 - Ein Lernziel beschreibt genau eine beobachtbare Fähigkeit und beginnt mit „Kann …“ oder „Kennt …“.
 - Jedes Lernziel verweist auf den amtlichen Lehrplan mit Titel, Abschnitt und Link.
 - Amtliche Texte werden nicht kopiert.
+- Jede Fachdatei sagt, ob sie gegen das amtliche Dokument gelesen wurde. Den Stand aller Dateien zeigt das [Prüfprotokoll](lehrplan-pruefung.md); offene Dateien kennzeichnet die App mit einem Hinweis.
 
 ## Regeln für das Datenpaket
 
@@ -56,35 +57,23 @@ Der Grund ist Qualität: Ein vollständiger Satz Lernziele für alle Fächer umf
 - Ein Prüfskript (`npm run validate:curricula`) weist fehlerhafte Pakete automatisch zurück: doppelte Kennungen, fehlende Quellen, unbekannte Stufen.
 - Eigene Lernziele einer Nutzerin liegen in ihren Daten und nicht im Paket.
 
-## Geplanter Dateiaufbau
+## Dateiaufbau
 
-Der genaue Aufbau wird beim Bau als Formatbeschreibung unter `curricula/schema/` festgelegt und dort verbindlich dokumentiert. Die Richtung:
+Den genauen Aufbau mit Beispielen beschreibt [curricula/schema/README.md](../curricula/schema/README.md).
 
 ```text
 curricula/
-  schema/                    Formatbeschreibung der Pakete
+  schema/README.md           Formatbeschreibung der Pakete
   de-nw/
-    manifest.json            Bundesland, Paketversion, Schulformen, Fächer, Stufen
+    manifest.json            Paketversion, Schulformen, Fächer
     grundschule/
-      mathematik.json        Bereiche und Lernziele eines Fachs
+      mathematik.json        Quelle, Prüfstand, Stufen, Bereiche und Lernziele eines Fachs
       deutsch.json
     realschule/
       ...
     gymnasium/
       ...
 ```
-
-Ein Lernziel enthält mindestens:
-
-| Feld | Bedeutung | Beispiel |
-| --- | --- | --- |
-| `id` | Feste Kennung, ändert sich nie | `de-nw.gym.mathematik.erprobungsstufe.arithmetik.012` |
-| `title` | Lernziel in eigenen Worten | Kann Brüche mit gleichem Nenner addieren |
-| `description` | Optionale Erläuterung oder Beispielaufgabe | |
-| `stage` | Stufe laut Lehrplan | Erprobungsstufe |
-| `area` | Bereich des Fachs | Arithmetik und Algebra |
-| `source` | Titel, Abschnitt und Link zum amtlichen Lehrplan | |
-| `status` | `aktiv` oder `abgelöst` | aktiv |
 
 ## Einen Lehrplan beitragen
 

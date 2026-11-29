@@ -6,9 +6,9 @@ Version 1 entsteht in zwölf Phasen; jede endet mit grünen Prüfungen und einem
 
 - [x] Konzept und Projektgrundlage (Dokumentation, Lizenzen, Beitragsregeln, Vorlagen)
 - [x] 1. Grundgerüst
-- [ ] 2. Datenmodell und Speicher
-- [ ] 3. Lehrplan-Format
-- [ ] 4. NRW-Paket
+- [x] 2. Datenmodell und Speicher
+- [x] 3. Lehrplan-Format
+- [x] 4. NRW-Paket
 - [ ] 5. Kinder und Gruppen
 - [ ] 6. Lernstand
 - [ ] 7. Noten

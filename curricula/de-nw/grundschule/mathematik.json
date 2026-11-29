@@ -1,0 +1,529 @@
+{
+  "id": "de-nw.gs.mathematik",
+  "packageId": "de-nw",
+  "schoolType": "grundschule",
+  "subject": "mathematik",
+  "name": "Mathematik",
+  "source": {
+    "title": "Lehrplan Mathematik für die Primarstufe in Nordrhein-Westfalen (Sammelband, Heft 2012)",
+    "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_sammelband_2021_08_02.pdf",
+    "officialVersion": "Runderlass vom 01.07.2021"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Bereiche und Lernziele gegen den amtlichen Lehrplan gelesen.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "schuleingangsphase",
+      "name": "Schuleingangsphase (Klassen 1 und 2)",
+      "grades": [1, 2]
+    },
+    {
+      "id": "klasse-4",
+      "name": "Ende der Klasse 4 (Klassen 3 und 4)",
+      "grades": [3, 4]
+    }
+  ],
+  "areas": [
+    {
+      "id": "zahlen-und-operationen",
+      "name": "Zahlen und Operationen"
+    },
+    {
+      "id": "raum-und-form",
+      "name": "Raum und Form"
+    },
+    {
+      "id": "groessen-und-messen",
+      "name": "Größen und Messen"
+    },
+    {
+      "id": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "name": "Daten, Häufigkeiten, Wahrscheinlichkeiten"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.001",
+      "title": "Kann Zahlen bis 100 lesen, schreiben und der Größe nach ordnen",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.002",
+      "title": "Kann bis 100 vorwärts und rückwärts zählen, auch in Schritten",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.003",
+      "title": "Kann Zehner und Einer einer Zahl benennen und darstellen",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.004",
+      "title": "Kann Vorgänger, Nachfolger, die Hälfte und das Doppelte einer Zahl angeben",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.005",
+      "title": "Kann zu einer Alltagssituation die passende Rechenart wählen",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.006",
+      "title": "Kann die Aufgaben des kleinen Einspluseins auswendig",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.007",
+      "title": "Kann die Kernaufgaben des kleinen Einmaleins auswendig",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.008",
+      "title": "Kann im Zahlenraum bis 100 addieren und subtrahieren und den Rechenweg erklären",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.009",
+      "title": "Kann ein Ergebnis im Zahlenraum bis 100 ungefähr abschätzen",
+      "stage": "schuleingangsphase",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.001",
+      "title": "Kann Lagebeziehungen wie rechts, links, oben und unten beschreiben",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.002",
+      "title": "Kann sich nach einer mündlichen Anweisung im Raum orientieren",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.003",
+      "title": "Kann Rechteck, Quadrat, Dreieck und Kreis erkennen und benennen",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.004",
+      "title": "Kann Würfel, Quader und Kugel erkennen und benennen",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.005",
+      "title": "Kann Muster legen und fortsetzen",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.006",
+      "title": "Kann erkennen, ob eine einfache Figur achsensymmetrisch ist",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.007",
+      "title": "Kann Linien und Figuren frei und mit dem Lineal zeichnen",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.008",
+      "title": "Kann einfache Würfelgebäude bauen",
+      "stage": "schuleingangsphase",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.001",
+      "title": "Kann Längen mit dem Lineal oder Zollstock messen",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.002",
+      "title": "Kann Geldbeträge, Zeitspannen und Längen vergleichen und ordnen",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.003",
+      "title": "Kann Euro und Cent sowie Meter und Zentimeter umwandeln",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.004",
+      "title": "Kann Uhrzeiten auf analogen und digitalen Uhren ablesen und einstellen",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.005",
+      "title": "Kann Größen mithilfe bekannter Vergleichsgrößen schätzen",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.006",
+      "title": "Kann einfache Brüche wie ein halb und ein Viertel bei Größen verwenden",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.007",
+      "title": "Kann mit ganzzahligen Größen rechnen",
+      "stage": "schuleingangsphase",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.001",
+      "title": "Kann Daten aus dem Alltag sammeln",
+      "stage": "schuleingangsphase",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.002",
+      "title": "Kann Daten in einer Tabelle oder einem einfachen Diagramm darstellen",
+      "stage": "schuleingangsphase",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.003",
+      "title": "Kann Informationen aus Kalendern, Tabellen und Diagrammen ablesen",
+      "stage": "schuleingangsphase",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.004",
+      "title": "Kann bei einfachen Aufgaben die Anzahl der Möglichkeiten bestimmen",
+      "stage": "schuleingangsphase",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.005",
+      "title": "Kann beschreiben, ob ein Ereignis sicher, wahrscheinlich oder unmöglich ist",
+      "stage": "schuleingangsphase",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Schuleingangsphase – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.010",
+      "title": "Kann Zahlen bis 1.000.000 lesen, schreiben, ordnen und darstellen",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.011",
+      "title": "Kann alle Aufgaben des kleinen Einmaleins auswendig",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.012",
+      "title": "Kann Rechenvorteile und Rechengesetze in allen vier Grundrechenarten nutzen",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.013",
+      "title": "Kann schriftlich addieren",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.014",
+      "title": "Kann schriftlich subtrahieren",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.015",
+      "title": "Kann schriftlich multiplizieren",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.016",
+      "title": "Kann dividieren und den Rest angeben und erklären",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.017",
+      "title": "Kann runden, überschlagen und Ergebnisse auf Plausibilität prüfen",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.018",
+      "title": "Kann entscheiden, ob Kopfrechnen, halbschriftliches oder schriftliches Rechnen passt",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.zahlen-und-operationen.019",
+      "title": "Kann einen Rechenweg verständlich beschreiben und mit anderen vergleichen",
+      "stage": "klasse-4",
+      "area": "zahlen-und-operationen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Zahlen und Operationen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.009",
+      "title": "Kann sich mit einem Wegeplan orientieren",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.010",
+      "title": "Kann Bewegungen von Figuren und Körpern in der Vorstellung ausführen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.011",
+      "title": "Kann Figuren wie Sechseck und Parallelogramm beschreiben und rechte Winkel erkennen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.012",
+      "title": "Kann Umfang und Flächeninhalt einfacher Figuren bestimmen und vergleichen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.013",
+      "title": "Kann Körper wie Pyramide und Zylinder nach Eigenschaften ordnen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.014",
+      "title": "Kann Würfelgebäude nach Plan bauen und Würfelnetze zuordnen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.015",
+      "title": "Kann den Rauminhalt mit Einheitswürfeln bestimmen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.016",
+      "title": "Kann Spiegelbilder zeichnen und Figuren vergrößern oder verkleinern",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.raum-und-form.017",
+      "title": "Kann mit Zirkel und Geodreieck sachgerecht zeichnen",
+      "stage": "klasse-4",
+      "area": "raum-und-form",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Raum und Form",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.008",
+      "title": "Kann Gewichte und Rauminhalte messen und vergleichen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.009",
+      "title": "Kann Einheiten für Länge, Gewicht und Rauminhalt umwandeln",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.010",
+      "title": "Kann Gewichte und Längen mithilfe bekannter Vergleichsgrößen schätzen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.011",
+      "title": "Kann Zeitspannen von Sekunden bis Jahren einordnen und berechnen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.012",
+      "title": "Kann mit Größen in Kommaschreibweise rechnen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.013",
+      "title": "Kann Größenangaben in verschiedenen Schreibweisen darstellen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.groessen-und-messen.014",
+      "title": "Kann Sachaufgaben mit Größen lösen",
+      "stage": "klasse-4",
+      "area": "groessen-und-messen",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Größen und Messen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.006",
+      "title": "Kann Daten in Tabellen und Diagrammen darstellen, auch digital",
+      "stage": "klasse-4",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.007",
+      "title": "Kann Daten deuten und damit Fragen beantworten",
+      "stage": "klasse-4",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.008",
+      "title": "Kann bei Kombinationsaufgaben alle Möglichkeiten systematisch finden",
+      "stage": "klasse-4",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.009",
+      "title": "Kann die Wahrscheinlichkeit einfacher Ereignisse beschreiben und vergleichen",
+      "stage": "klasse-4",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.mathematik.daten-haeufigkeiten-wahrscheinlichkeiten.010",
+      "title": "Kann Daten mithilfe von Tabellen ordnen",
+      "stage": "klasse-4",
+      "area": "daten-haeufigkeiten-wahrscheinlichkeiten",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Daten, Häufigkeiten, Wahrscheinlichkeiten",
+      "status": "aktiv"
+    }
+  ]
+}

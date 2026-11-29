@@ -1,0 +1,311 @@
+{
+  "id": "de-nw",
+  "name": "Nordrhein-Westfalen",
+  "version": "0.1.0",
+  "schoolTypes": [
+    {
+      "id": "grundschule",
+      "name": "Grundschule",
+      "grades": [1, 2, 3, 4],
+      "subjects": [
+        {
+          "id": "mathematik",
+          "name": "Mathematik",
+          "depth": "full",
+          "file": "grundschule/mathematik.json"
+        },
+        {
+          "id": "deutsch",
+          "name": "Deutsch",
+          "depth": "full",
+          "file": "grundschule/deutsch.json"
+        },
+        {
+          "id": "englisch",
+          "name": "Englisch",
+          "depth": "full",
+          "file": "grundschule/englisch.json"
+        },
+        {
+          "id": "sachunterricht",
+          "name": "Sachunterricht",
+          "depth": "skeleton",
+          "file": "grundschule/sachunterricht.json"
+        },
+        {
+          "id": "kunst",
+          "name": "Kunst",
+          "depth": "skeleton",
+          "file": "grundschule/kunst.json"
+        },
+        {
+          "id": "musik",
+          "name": "Musik",
+          "depth": "skeleton",
+          "file": "grundschule/musik.json"
+        },
+        {
+          "id": "sport",
+          "name": "Sport",
+          "depth": "skeleton",
+          "file": "grundschule/sport.json"
+        },
+        {
+          "id": "evangelische-religionslehre",
+          "name": "Evangelische Religionslehre",
+          "depth": "skeleton",
+          "file": "grundschule/evangelische-religionslehre.json"
+        },
+        {
+          "id": "katholische-religionslehre",
+          "name": "Katholische Religionslehre",
+          "depth": "skeleton",
+          "file": "grundschule/katholische-religionslehre.json"
+        },
+        {
+          "id": "praktische-philosophie",
+          "name": "Praktische Philosophie",
+          "depth": "skeleton",
+          "file": "grundschule/praktische-philosophie.json"
+        }
+      ]
+    },
+    {
+      "id": "realschule",
+      "name": "Realschule",
+      "grades": [5, 6, 7, 8, 9, 10],
+      "subjects": [
+        {
+          "id": "deutsch",
+          "name": "Deutsch",
+          "depth": "full",
+          "file": "realschule/deutsch.json"
+        },
+        {
+          "id": "mathematik",
+          "name": "Mathematik",
+          "depth": "full",
+          "file": "realschule/mathematik.json"
+        },
+        {
+          "id": "englisch",
+          "name": "Englisch",
+          "depth": "full",
+          "file": "realschule/englisch.json"
+        },
+        {
+          "id": "geschichte",
+          "name": "Geschichte",
+          "depth": "skeleton",
+          "file": "realschule/geschichte.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "erdkunde",
+          "name": "Erdkunde",
+          "depth": "skeleton",
+          "file": "realschule/erdkunde.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "politik",
+          "name": "Politik",
+          "depth": "skeleton",
+          "file": "realschule/politik.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "wirtschaft",
+          "name": "Wirtschaft",
+          "depth": "skeleton",
+          "file": "realschule/wirtschaft.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "biologie",
+          "name": "Biologie",
+          "depth": "skeleton",
+          "file": "realschule/biologie.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "chemie",
+          "name": "Chemie",
+          "depth": "skeleton",
+          "file": "realschule/chemie.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "physik",
+          "name": "Physik",
+          "depth": "skeleton",
+          "file": "realschule/physik.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "informatik",
+          "name": "Informatik",
+          "depth": "skeleton",
+          "file": "realschule/informatik.json"
+        },
+        {
+          "id": "kunst",
+          "name": "Kunst",
+          "depth": "skeleton",
+          "file": "realschule/kunst.json"
+        },
+        {
+          "id": "musik",
+          "name": "Musik",
+          "depth": "skeleton",
+          "file": "realschule/musik.json"
+        },
+        {
+          "id": "textilgestaltung",
+          "name": "Textilgestaltung",
+          "depth": "skeleton",
+          "file": "realschule/textilgestaltung.json"
+        },
+        {
+          "id": "religionslehre",
+          "name": "Religionslehre",
+          "depth": "skeleton",
+          "file": "realschule/religionslehre.json"
+        },
+        {
+          "id": "praktische-philosophie",
+          "name": "Praktische Philosophie",
+          "depth": "skeleton",
+          "file": "realschule/praktische-philosophie.json"
+        },
+        {
+          "id": "sport",
+          "name": "Sport",
+          "depth": "skeleton",
+          "file": "realschule/sport.json"
+        },
+        {
+          "id": "wahlpflichtfach",
+          "name": "Wahlpflichtfach",
+          "depth": "skeleton",
+          "file": "realschule/wahlpflichtfach.json"
+        }
+      ]
+    },
+    {
+      "id": "gymnasium",
+      "name": "Gymnasium (G9)",
+      "grades": [5, 6, 7, 8, 9, 10],
+      "subjects": [
+        {
+          "id": "deutsch",
+          "name": "Deutsch",
+          "depth": "full",
+          "file": "gymnasium/deutsch.json"
+        },
+        {
+          "id": "mathematik",
+          "name": "Mathematik",
+          "depth": "full",
+          "file": "gymnasium/mathematik.json"
+        },
+        {
+          "id": "englisch",
+          "name": "Englisch",
+          "depth": "full",
+          "file": "gymnasium/englisch.json"
+        },
+        {
+          "id": "zweite-fremdsprache",
+          "name": "Zweite Fremdsprache",
+          "depth": "skeleton",
+          "file": "gymnasium/zweite-fremdsprache.json"
+        },
+        {
+          "id": "erdkunde",
+          "name": "Erdkunde",
+          "depth": "skeleton",
+          "file": "gymnasium/erdkunde.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "geschichte",
+          "name": "Geschichte",
+          "depth": "skeleton",
+          "file": "gymnasium/geschichte.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "wirtschaft-politik",
+          "name": "Wirtschaft-Politik",
+          "depth": "skeleton",
+          "file": "gymnasium/wirtschaft-politik.json",
+          "group": "Gesellschaftslehre"
+        },
+        {
+          "id": "biologie",
+          "name": "Biologie",
+          "depth": "skeleton",
+          "file": "gymnasium/biologie.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "chemie",
+          "name": "Chemie",
+          "depth": "skeleton",
+          "file": "gymnasium/chemie.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "physik",
+          "name": "Physik",
+          "depth": "skeleton",
+          "file": "gymnasium/physik.json",
+          "group": "Naturwissenschaften"
+        },
+        {
+          "id": "informatik",
+          "name": "Informatik",
+          "depth": "skeleton",
+          "file": "gymnasium/informatik.json"
+        },
+        {
+          "id": "kunst",
+          "name": "Kunst",
+          "depth": "skeleton",
+          "file": "gymnasium/kunst.json"
+        },
+        {
+          "id": "musik",
+          "name": "Musik",
+          "depth": "skeleton",
+          "file": "gymnasium/musik.json"
+        },
+        {
+          "id": "religionslehre",
+          "name": "Religionslehre",
+          "depth": "skeleton",
+          "file": "gymnasium/religionslehre.json"
+        },
+        {
+          "id": "praktische-philosophie",
+          "name": "Praktische Philosophie",
+          "depth": "skeleton",
+          "file": "gymnasium/praktische-philosophie.json"
+        },
+        {
+          "id": "sport",
+          "name": "Sport",
+          "depth": "skeleton",
+          "file": "gymnasium/sport.json"
+        },
+        {
+          "id": "wahlpflichtunterricht",
+          "name": "Wahlpflichtunterricht",
+          "depth": "skeleton",
+          "file": "gymnasium/wahlpflichtunterricht.json"
+        }
+      ]
+    }
+  ]
+}

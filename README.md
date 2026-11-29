@@ -56,7 +56,7 @@ Mehr dazu in der [Architektur](docs/architektur.md).
 | --- | --- | --- | --- |
 | Nordrhein-Westfalen | Grundschule (1 bis 4), Realschule (5 bis 10), Gymnasium G9 (5 bis 10) | Deutsch, Mathematik, Englisch | Alle übrigen Fächer |
 
-„Gerüst“ heißt: Fach, Stufen und Bereiche sind vorhanden, einzelne Lernziele ergänzt man selbst oder sie kommen als Beitrag dazu. Weitere Bundesländer sind willkommen, siehe [Lehrplan-Format](docs/lehrplan.md).
+„Gerüst“ heißt: Das Fach ist auswählbar, Lernziele ergänzt man selbst oder sie kommen als Beitrag dazu. Das Paket enthält 545 Lernziele; welche Dateien gegen die amtlichen Lehrpläne gelesen sind, steht im [Prüfprotokoll](docs/lehrplan-pruefung.md). Weitere Bundesländer sind willkommen, siehe [Lehrplan-Format](docs/lehrplan.md).
 
 ## Dokumentation
 

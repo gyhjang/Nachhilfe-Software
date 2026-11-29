@@ -1,0 +1,558 @@
+{
+  "id": "de-nw.rs.deutsch",
+  "packageId": "de-nw",
+  "schoolType": "realschule",
+  "subject": "deutsch",
+  "name": "Deutsch",
+  "source": {
+    "title": "Kernlehrplan Deutsch für die Sekundarstufe I, Realschule (Heft 3315)",
+    "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_d_klp_2022_06_17_0.pdf",
+    "officialVersion": "Runderlass vom 02.06.2022"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Inhaltsfelder und Lernziele gegen den amtlichen Kernlehrplan gelesen.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "klasse-5-6",
+      "name": "Doppeljahrgangsstufe 5/6",
+      "grades": [5, 6]
+    },
+    {
+      "id": "klasse-7-8",
+      "name": "Doppeljahrgangsstufe 7/8",
+      "grades": [7, 8]
+    },
+    {
+      "id": "klasse-9-10",
+      "name": "Doppeljahrgangsstufe 9/10",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [
+    {
+      "id": "sprache",
+      "name": "Sprache"
+    },
+    {
+      "id": "texte",
+      "name": "Texte"
+    },
+    {
+      "id": "kommunikation",
+      "name": "Kommunikation"
+    },
+    {
+      "id": "medien",
+      "name": "Medien"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.rs.deutsch.sprache.001",
+      "title": "Kann Wortarten bestimmen",
+      "stage": "klasse-5-6",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.002",
+      "title": "Kann gebeugte Wortformen und Wortbildung unterscheiden",
+      "stage": "klasse-5-6",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.003",
+      "title": "Kann Satzglieder und Satzarten bestimmen",
+      "stage": "klasse-5-6",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.004",
+      "title": "Kann die Bedeutung unbekannter Wörter aus dem Zusammenhang erschließen",
+      "stage": "klasse-5-6",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.005",
+      "title": "Kann Rechtschreibstrategien anwenden",
+      "stage": "klasse-5-6",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.001",
+      "title": "Kann Figuren und Handlung einer Erzählung beschreiben",
+      "stage": "klasse-5-6",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.002",
+      "title": "Kann ein Gedicht untersuchen",
+      "stage": "klasse-5-6",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.003",
+      "title": "Kann erkennen, welchen Zweck ein Sachtext hat",
+      "stage": "klasse-5-6",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.004",
+      "title": "Kann zu einem literarischen Text einen eigenen Text schreiben",
+      "stage": "klasse-5-6",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.005",
+      "title": "Kann Sachtexte miteinander vergleichen",
+      "stage": "klasse-5-6",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.001",
+      "title": "Kann erkennen, warum ein Gespräch gelingt oder misslingt",
+      "stage": "klasse-5-6",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.002",
+      "title": "Kann die Absicht eines Gesprächspartners erkennen",
+      "stage": "klasse-5-6",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.003",
+      "title": "Kann aktiv zuhören",
+      "stage": "klasse-5-6",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.004",
+      "title": "Kann einschätzen, wie das eigene Verhalten auf andere wirkt",
+      "stage": "klasse-5-6",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.005",
+      "title": "Kann deutlich und verständlich sprechen",
+      "stage": "klasse-5-6",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.001",
+      "title": "Kann Lesestrategien passend zu Medium und Leseziel einsetzen",
+      "stage": "klasse-5-6",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.002",
+      "title": "Kann verschiedene Medien und ihre Aufgaben beschreiben",
+      "stage": "klasse-5-6",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.003",
+      "title": "Kann Informationen gezielt auswerten",
+      "stage": "klasse-5-6",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.004",
+      "title": "Kann einschätzen, was im Internet öffentlich sichtbar ist",
+      "stage": "klasse-5-6",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.005",
+      "title": "Kann prüfen, ob eine Quelle verlässlich ist",
+      "stage": "klasse-5-6",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.006",
+      "title": "Kann Verbformen wie Aktiv und Passiv unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.007",
+      "title": "Kann komplexe Satzstrukturen untersuchen",
+      "stage": "klasse-7-8",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.008",
+      "title": "Kann Kommas in Satzgefügen richtig setzen",
+      "stage": "klasse-7-8",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.009",
+      "title": "Kann Sprachvarianten wie Standardsprache und Umgangssprache unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.010",
+      "title": "Kann Synonyme und mehrdeutige Wörter gezielt einsetzen",
+      "stage": "klasse-7-8",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.006",
+      "title": "Kann Figuren, Handlung und Erzählperspektive analysieren",
+      "stage": "klasse-7-8",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.007",
+      "title": "Kann erklären, wie Inhalt, Form und Wirkung eines Textes zusammenhängen",
+      "stage": "klasse-7-8",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.008",
+      "title": "Kann Merkmale literarischer Gattungen unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.009",
+      "title": "Kann die eigene Deutung eines Textes begründen",
+      "stage": "klasse-7-8",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.010",
+      "title": "Kann den Aufbau eines Sachtextes erklären",
+      "stage": "klasse-7-8",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.006",
+      "title": "Kann Diskussionen und Präsentationen mitgestalten",
+      "stage": "klasse-7-8",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.007",
+      "title": "Kann den eigenen Standpunkt begründen",
+      "stage": "klasse-7-8",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.008",
+      "title": "Kann in Konflikten Lösungen entwickeln",
+      "stage": "klasse-7-8",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.009",
+      "title": "Kann Körpersprache deuten",
+      "stage": "klasse-7-8",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.010",
+      "title": "Kann persönliche und digitale Kommunikation unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.006",
+      "title": "Kann Leseergebnisse grafisch darstellen",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.007",
+      "title": "Kann Suchergebnisse und Webseiten kritisch einordnen",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.008",
+      "title": "Kann Wirklichkeit und virtuelle Welten unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.009",
+      "title": "Kann einen Film mit Fachbegriffen analysieren",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.010",
+      "title": "Kann untersuchen, wie Werbung wirkt",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.011",
+      "title": "Kann Persönlichkeitsrechte beim Umgang mit Medien beachten",
+      "stage": "klasse-7-8",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.011",
+      "title": "Kann rhetorische Mittel erkennen und ihre beeinflussende Wirkung beschreiben",
+      "stage": "klasse-9-10",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.012",
+      "title": "Kann Sprachstile beurteilen",
+      "stage": "klasse-9-10",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.013",
+      "title": "Kann Beispiele für Sprachwandel erläutern",
+      "stage": "klasse-9-10",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.014",
+      "title": "Kann diskriminierende Sprache erkennen und bewerten",
+      "stage": "klasse-9-10",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.sprache.015",
+      "title": "Kann Texte sprachlich schlüssig verknüpfen",
+      "stage": "klasse-9-10",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.011",
+      "title": "Kann das Thema eines Textes bestimmen und ihn unter einer Fragestellung analysieren",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.012",
+      "title": "Kann eine Deutung mit Hintergrundwissen begründen",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.013",
+      "title": "Kann Konflikte und Beziehungen zwischen Figuren erläutern",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.014",
+      "title": "Kann literarische Texte miteinander vergleichen",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.015",
+      "title": "Kann Sachtexte bewerten",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.texte.016",
+      "title": "Kann eine Bewerbung schreiben",
+      "stage": "klasse-9-10",
+      "area": "texte",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.011",
+      "title": "Kann Sachebene und Beziehungsebene eines Gesprächs unterscheiden",
+      "stage": "klasse-9-10",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.012",
+      "title": "Kann Gesprächsstrategien erkennen",
+      "stage": "klasse-9-10",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.013",
+      "title": "Kann die Sprache passend zu Anlass und Gegenüber wählen",
+      "stage": "klasse-9-10",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.014",
+      "title": "Kann Gesprächsrollen wie die Moderation übernehmen",
+      "stage": "klasse-9-10",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.kommunikation.015",
+      "title": "Kann Gesprächsergebnisse zusammenfassen",
+      "stage": "klasse-9-10",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.012",
+      "title": "Kann Texte gezielt und vergleichend lesen",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.013",
+      "title": "Kann erklären, wie Suchmaschinen und soziale Medien funktionieren",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.014",
+      "title": "Kann Chancen und Risiken des Internets benennen",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.015",
+      "title": "Kann erkennen, dass Medien Wirklichkeit gestalten",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.016",
+      "title": "Kann quellenkritisch recherchieren",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.deutsch.medien.017",
+      "title": "Kann richtig zitieren und Veröffentlichungsrechte beachten",
+      "stage": "klasse-9-10",
+      "area": "medien",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Medien",
+      "status": "aktiv"
+    }
+  ]
+}

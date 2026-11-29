@@ -1,0 +1,565 @@
+{
+  "id": "de-nw.rs.englisch",
+  "packageId": "de-nw",
+  "schoolType": "realschule",
+  "subject": "englisch",
+  "name": "Englisch",
+  "source": {
+    "title": "Kernlehrplan Englisch für die Sekundarstufe I, Realschule (Heft 3303)",
+    "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/rs_e_klp_2021_07_14.pdf",
+    "officialVersion": "Runderlass vom 18.06.2021"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Kompetenzbereiche und Lernziele gegen den amtlichen Kernlehrplan gelesen. Die Zuordnung der Stufen zu Klassen steht nicht im Kernlehrplan.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "erprobungsstufe",
+      "name": "Erprobungsstufe (Klassen 5 und 6)",
+      "grades": [5, 6]
+    },
+    {
+      "id": "ende-sekundarstufe-1",
+      "name": "Bis zum Ende der Sekundarstufe I (Klassen 7 bis 10)",
+      "grades": [7, 8, 9, 10]
+    }
+  ],
+  "areas": [
+    {
+      "id": "funktionale-kommunikative-kompetenz",
+      "name": "Funktionale kommunikative Kompetenz"
+    },
+    {
+      "id": "interkulturelle-kommunikative-kompetenz",
+      "name": "Interkulturelle kommunikative Kompetenz"
+    },
+    {
+      "id": "text-und-medienkompetenz",
+      "name": "Text- und Medienkompetenz"
+    },
+    {
+      "id": "sprachlernkompetenz",
+      "name": "Sprachlernkompetenz"
+    },
+    {
+      "id": "sprachbewusstheit",
+      "name": "Sprachbewusstheit"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.001",
+      "title": "Kann einfache Hörtexte zu vertrauten Themen verstehen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.002",
+      "title": "Kann einfache Lesetexte zu vertrauten Themen verstehen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.003",
+      "title": "Kann ein Alltagsgespräch beginnen, führen und beenden",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.004",
+      "title": "Kann Arbeitsergebnisse kurz zusammenhängend vorstellen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.005",
+      "title": "Kann einen einfachen Text nacherzählen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.006",
+      "title": "Kann kurze Alltagstexte schreiben und Mustertexte umformen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.007",
+      "title": "Kann einfache Informationen sinngemäß in die andere Sprache übertragen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.008",
+      "title": "Kann simple present und simple past verwenden",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.009",
+      "title": "Kann present progressive und present perfect verwenden",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.010",
+      "title": "Kann mit will und going to über Zukünftiges sprechen",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.011",
+      "title": "Kann can und must verwenden",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.012",
+      "title": "Kann Adjektive steigern",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.013",
+      "title": "Kann Bedingungssätze vom Typ 1 bilden",
+      "stage": "erprobungsstufe",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.001",
+      "title": "Kennt Alltag, Schule, Familie und Feste in Großbritannien",
+      "stage": "erprobungsstufe",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.002",
+      "title": "Kann die eigene Sichtweise mit der anderer Kulturen vergleichen",
+      "stage": "erprobungsstufe",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.003",
+      "title": "Kann sich in Alltagssituationen in andere hineinversetzen",
+      "stage": "erprobungsstufe",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.004",
+      "title": "Kann einfache kulturelle Höflichkeitsregeln beachten",
+      "stage": "erprobungsstufe",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.001",
+      "title": "Kann Thema, Inhalt und Aussage einfacher Texte benennen",
+      "stage": "erprobungsstufe",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.002",
+      "title": "Kann einen Text in Einleitung, Hauptteil und Schluss gliedern",
+      "stage": "erprobungsstufe",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.003",
+      "title": "Kann nach Vorgabe Informationen recherchieren und ordnen",
+      "stage": "erprobungsstufe",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.004",
+      "title": "Kann nach Vorgabe kurze Texte erstellen, auch digital",
+      "stage": "erprobungsstufe",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.001",
+      "title": "Kann Vokabeln mit einfachen Methoden lernen",
+      "stage": "erprobungsstufe",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.002",
+      "title": "Kann Übungsaufgaben bearbeiten, auch digital",
+      "stage": "erprobungsstufe",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.003",
+      "title": "Kann einfache Sprachregeln selbst erschließen und anwenden",
+      "stage": "erprobungsstufe",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.004",
+      "title": "Kann ein zweisprachiges Wörterbuch und das Lehrwerk als Hilfe nutzen",
+      "stage": "erprobungsstufe",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.005",
+      "title": "Kann den eigenen Lernfortschritt einschätzen",
+      "stage": "erprobungsstufe",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.001",
+      "title": "Kann Regelmäßigkeiten in Rechtschreibung, Aussprache und Grammatik erkennen",
+      "stage": "erprobungsstufe",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.002",
+      "title": "Kann Englisch mit Deutsch oder anderen Sprachen vergleichen",
+      "stage": "erprobungsstufe",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.003",
+      "title": "Kann einfache Zusammenhänge zwischen Sprache und Kultur erkennen",
+      "stage": "erprobungsstufe",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.004",
+      "title": "Kann die eigene Sprache an einfache Situationen anpassen",
+      "stage": "erprobungsstufe",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.014",
+      "title": "Kann längere Hörtexte verstehen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.015",
+      "title": "Kann längere Lesetexte verstehen, auch nicht ausdrücklich Gesagtes",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.016",
+      "title": "Kann Gesprächen flexibel folgen und Verständnisprobleme klären",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.017",
+      "title": "Kann Texte mündlich zusammenfassen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.018",
+      "title": "Kann eine Präsentation mit Materialien halten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.019",
+      "title": "Kann längere beschreibende, erzählende, erklärende und argumentierende Texte schreiben",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.020",
+      "title": "Kann längere Äußerungen sinngemäß übertragen und bündeln",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.021",
+      "title": "Kann past progressive und past perfect verwenden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.022",
+      "title": "Kann Aktiv und Passiv verwenden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.023",
+      "title": "Kann indirekte Rede bilden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.024",
+      "title": "Kann Relativsätze bilden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.025",
+      "title": "Kann Bedingungssätze vom Typ 2 und 3 bilden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.026",
+      "title": "Kann Gerundium, Partizip- und Infinitivkonstruktionen verwenden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.funktionale-kommunikative-kompetenz.027",
+      "title": "Kann modale Hilfsverben wie should, would und might verwenden",
+      "stage": "ende-sekundarstufe-1",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.005",
+      "title": "Kennt wichtige Aspekte des Lebens im Vereinigten Königreich, in den USA und einem weiteren englischsprachigen Land",
+      "stage": "ende-sekundarstufe-1",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.006",
+      "title": "Kann Chancen und Herausforderungen kultureller Vielfalt erläutern",
+      "stage": "ende-sekundarstufe-1",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.007",
+      "title": "Kann Klischees erläutern und hinterfragen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.008",
+      "title": "Kann kulturelle Missverständnisse erkennen und klären",
+      "stage": "ende-sekundarstufe-1",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.interkulturelle-kommunikative-kompetenz.009",
+      "title": "Kann sich zu Themen wie Medien, Umwelt und Berufsorientierung äußern",
+      "stage": "ende-sekundarstufe-1",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.005",
+      "title": "Kann authentische Texte auf Aufbau, Absicht und Textsorte untersuchen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.006",
+      "title": "Kann wichtige Informationen herausfiltern und aufbereiten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.007",
+      "title": "Kann Gestaltungsmittel beschreiben und ihre Wirkung beurteilen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.008",
+      "title": "Kann Ergebnisse mit digitalen Werkzeugen passend für das Publikum gestalten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.text-und-medienkompetenz.009",
+      "title": "Kann beim Erstellen von Medienprodukten rechtliche Regeln beachten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.006",
+      "title": "Kann verschiedene Methoden der Wortschatzarbeit einsetzen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.007",
+      "title": "Kann grammatische Strukturen in Texten erkennen und Regeln ableiten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.008",
+      "title": "Kann sprachliche Mittel durch Ausprobieren festigen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.009",
+      "title": "Kann digitale Hilfsmittel nutzen und Übersetzungsprogramme kritisch einsetzen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachlernkompetenz.010",
+      "title": "Kann Lernfortschritt und Rückmeldungen selbstständig auswerten",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.005",
+      "title": "Kann sprachliche Regelmäßigkeiten und Abweichungen beschreiben",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.006",
+      "title": "Kann Unterschiede zwischen britischem und amerikanischem Englisch benennen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.007",
+      "title": "Kann Englisch mit anderen Sprachen vergleichen",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.008",
+      "title": "Kann Zusammenhänge zwischen Sprache und Kultur beschreiben",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.englisch.sprachbewusstheit.009",
+      "title": "Kann das eigene und fremdes Gesprächsverhalten reflektieren",
+      "stage": "ende-sekundarstufe-1",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I – Sprachbewusstheit",
+      "status": "aktiv"
+    }
+  ]
+}

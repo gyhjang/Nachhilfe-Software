@@ -1,0 +1,30 @@
+{
+  "id": "de-nw.gs.evangelische-religionslehre",
+  "packageId": "de-nw",
+  "schoolType": "grundschule",
+  "subject": "evangelische-religionslehre",
+  "name": "Evangelische Religionslehre",
+  "source": {
+    "title": "Lehrplannavigator NRW, Grundschule",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "siehe Lehrplannavigator"
+  },
+  "review": {
+    "status": "offen",
+    "note": "Gerüst ohne Lernziele. Die Stufen sind Klassenbänder und keine amtliche Gliederung."
+  },
+  "stages": [
+    {
+      "id": "klasse-1-2",
+      "name": "Klassen 1 und 2",
+      "grades": [1, 2]
+    },
+    {
+      "id": "klasse-3-4",
+      "name": "Klassen 3 und 4",
+      "grades": [3, 4]
+    }
+  ],
+  "areas": [],
+  "goals": []
+}

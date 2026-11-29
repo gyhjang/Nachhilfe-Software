@@ -1,0 +1,372 @@
+{
+  "id": "de-nw.gs.englisch",
+  "packageId": "de-nw",
+  "schoolType": "grundschule",
+  "subject": "englisch",
+  "name": "Englisch",
+  "source": {
+    "title": "Lehrplan Englisch für die Primarstufe in Nordrhein-Westfalen (Heft 2012)",
+    "url": "https://lehrplannavigator.nrw.de/system/files/media/document/file/ps_lp_e_einzeldatei_2021_08_02.pdf",
+    "officialVersion": "Runderlass vom 01.07.2021"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Bereiche und Lernziele gegen den amtlichen Lehrplan gelesen. Der Lehrplan nennt Erwartungen nur für das Ende der Klasse 4.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "klasse-4",
+      "name": "Ende der Klasse 4 (Klassen 3 und 4)",
+      "grades": [3, 4]
+    }
+  ],
+  "areas": [
+    {
+      "id": "funktionale-kommunikative-kompetenz",
+      "name": "Funktionale kommunikative Kompetenz"
+    },
+    {
+      "id": "sprachliche-mittel",
+      "name": "Verfügen über sprachliche Mittel"
+    },
+    {
+      "id": "interkulturelle-kommunikative-kompetenz",
+      "name": "Interkulturelle kommunikative Kompetenz"
+    },
+    {
+      "id": "text-und-medienkompetenz",
+      "name": "Text- und Medienkompetenz"
+    },
+    {
+      "id": "sprachlernkompetenz",
+      "name": "Sprachlernkompetenz"
+    },
+    {
+      "id": "sprachbewusstheit",
+      "name": "Sprachbewusstheit"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.001",
+      "title": "Kann einfache Anweisungen im Unterricht verstehen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.002",
+      "title": "Kann kurzen Hörtexten mit Bildunterstützung wichtige Informationen entnehmen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.003",
+      "title": "Kann den Inhalt kurzer Hörgeschichten oder Filme nach mehrmaligem Hören wiedergeben",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.004",
+      "title": "Kann einfachen Sachtexten und Geschichten Informationen entnehmen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.005",
+      "title": "Kann schriftliche Arbeitsanweisungen lesen und umsetzen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.006",
+      "title": "Kann einfache Fragen zu einem Hör- oder Lesetext beantworten",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.007",
+      "title": "Kann sich in einfachen Sätzen an Unterrichtsgesprächen beteiligen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.008",
+      "title": "Kann einfache Fragen stellen und beantworten",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.009",
+      "title": "Kann mit Hilfe von Vorlagen zusammenhängend über Vertrautes sprechen",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.010",
+      "title": "Kann kurze Texte mit Satzbausteinen schreiben",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.funktionale-kommunikative-kompetenz.011",
+      "title": "Kann Gehörtes oder Gelesenes sinngemäß auf Deutsch wiedergeben",
+      "stage": "klasse-4",
+      "area": "funktionale-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Funktionale kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.001",
+      "title": "Kann einen Grundwortschatz zu vertrauten Themen anwenden",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.002",
+      "title": "Kann häufige feste Wendungen verwenden",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.003",
+      "title": "Kann vertraute Wörter verständlich aussprechen",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.004",
+      "title": "Kann die Satzmelodie von Aussagen und Fragen nachahmen",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.005",
+      "title": "Kann einfache Sätze nach bekannten Mustern bilden",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.006",
+      "title": "Kann geübte Wörter nach Vorlage richtig schreiben",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachliche-mittel.007",
+      "title": "Kann einfache Rechtschreibregeln beachten",
+      "stage": "klasse-4",
+      "area": "sprachliche-mittel",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Verfügen über sprachliche Mittel",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.001",
+      "title": "Kennt Beispiele aus dem Alltag englischsprachiger Kinder",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.002",
+      "title": "Kennt Feste aus englischsprachigen Ländern",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.003",
+      "title": "Kann Gemeinsamkeiten und Unterschiede zur eigenen Lebenswelt benennen",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.004",
+      "title": "Kann anderen Kulturen offen und respektvoll begegnen",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.005",
+      "title": "Kann Begrüßungs- und Höflichkeitsformen passend verwenden",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.006",
+      "title": "Kann Klischees über andere Länder hinterfragen",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.interkulturelle-kommunikative-kompetenz.007",
+      "title": "Kann in einfachen Begegnungen mit anderen Kulturen wertschätzend handeln",
+      "stage": "klasse-4",
+      "area": "interkulturelle-kommunikative-kompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Interkulturelle kommunikative Kompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.001",
+      "title": "Kann den Aufbau einfacher Texte erkennen",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.002",
+      "title": "Kann passende englische Materialien wie Bilderbücher oder Lieder auswählen und nutzen",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.003",
+      "title": "Kann beschreiben, wie ein Text oder Medium gestaltet ist und wozu",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.004",
+      "title": "Kann mit Vorlagen kurze Texte für andere schreiben",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.005",
+      "title": "Kann mit Vorlagen eine kurze Tonaufnahme erstellen",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.text-und-medienkompetenz.006",
+      "title": "Kann digitale Geräte nutzen, um eigene Texte oder Aufnahmen zu erstellen",
+      "stage": "klasse-4",
+      "area": "text-und-medienkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Text- und Medienkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachlernkompetenz.001",
+      "title": "Kann Wortbedeutungen aus Bildern, Gestik und Zusammenhang erschließen",
+      "stage": "klasse-4",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachlernkompetenz.002",
+      "title": "Kann ein Wörterbuch oder digitale Hilfen nutzen",
+      "stage": "klasse-4",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachlernkompetenz.003",
+      "title": "Kann den eigenen Lernfortschritt beschreiben",
+      "stage": "klasse-4",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachlernkompetenz.004",
+      "title": "Kann Lernstrategien ausprobieren und sagen, was hilft",
+      "stage": "klasse-4",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachlernkompetenz.005",
+      "title": "Kann allein, zu zweit und in der Gruppe arbeiten",
+      "stage": "klasse-4",
+      "area": "sprachlernkompetenz",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachlernkompetenz",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachbewusstheit.001",
+      "title": "Kann Regelmäßigkeiten in der englischen Sprache entdecken",
+      "stage": "klasse-4",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachbewusstheit.002",
+      "title": "Kann Ähnlichkeiten und Unterschiede zwischen Englisch und Deutsch benennen",
+      "stage": "klasse-4",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachbewusstheit.003",
+      "title": "Kann Vermutungen über Sprachregeln äußern",
+      "stage": "klasse-4",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachbewusstheit",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gs.englisch.sprachbewusstheit.004",
+      "title": "Kann Aussprache und Schreibung englischer Wörter vergleichen",
+      "stage": "klasse-4",
+      "area": "sprachbewusstheit",
+      "section": "Kompetenzerwartungen am Ende der Klasse 4 – Sprachbewusstheit",
+      "status": "aktiv"
+    }
+  ]
+}

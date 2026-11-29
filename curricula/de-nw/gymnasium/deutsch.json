@@ -1,0 +1,614 @@
+{
+  "id": "de-nw.gym.deutsch",
+  "packageId": "de-nw",
+  "schoolType": "gymnasium",
+  "subject": "deutsch",
+  "name": "Deutsch",
+  "source": {
+    "title": "Kernlehrplan Deutsch für die Sekundarstufe I, Gymnasium (Heft 3409)",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "Runderlass vom 23.06.2019"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Inhaltsfelder und Lernziele gegen den amtlichen Kernlehrplan gelesen (Archivkopie des Hefts 3409). Die Zuordnung der ersten und zweiten Stufe zu Klassen steht nicht im Kernlehrplan.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "erprobungsstufe",
+      "name": "Erprobungsstufe (Klassen 5 und 6)",
+      "grades": [5, 6]
+    },
+    {
+      "id": "erste-stufe",
+      "name": "Erste Stufe (Klassen 7 und 8)",
+      "grades": [7, 8]
+    },
+    {
+      "id": "zweite-stufe",
+      "name": "Zweite Stufe (Klassen 9 und 10)",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [
+    {
+      "id": "sprache",
+      "name": "Sprache"
+    },
+    {
+      "id": "texte",
+      "name": "Texte"
+    },
+    {
+      "id": "kommunikation",
+      "name": "Kommunikation"
+    },
+    {
+      "id": "medien",
+      "name": "Medien"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.gym.deutsch.sprache.001",
+      "title": "Kann Wortarten und gebeugte Wortformen erkennen",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.002",
+      "title": "Kann erklären, wie Wörter gebildet sind",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.003",
+      "title": "Kann Satzglieder und Satzarten untersuchen",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.004",
+      "title": "Kann einfache sprachliche Stilmittel deuten",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.005",
+      "title": "Kann Alltagssprache und Bildungssprache unterscheiden",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.006",
+      "title": "Kann Rechtschreibstrategien anwenden",
+      "stage": "erprobungsstufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.001",
+      "title": "Kann die Kernaussage eines Textes wiedergeben",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.002",
+      "title": "Kann Figuren und Handlung erschließen",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.003",
+      "title": "Kann ein Gedicht untersuchen",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.004",
+      "title": "Kann eine Geschichte passend fortsetzen",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.005",
+      "title": "Kann erkennen, welchen Zweck ein Text hat",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.006",
+      "title": "Kann Sachtexte miteinander vergleichen",
+      "stage": "erprobungsstufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.001",
+      "title": "Kann gelingende und misslingende Gespräche unterscheiden",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.002",
+      "title": "Kann Absichten von Gesprächspartnern erkennen",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.003",
+      "title": "Kann Gesprächsregeln mitentwickeln",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.004",
+      "title": "Kann aktiv zuhören",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.005",
+      "title": "Kann bedenken, wie eigene Äußerungen wirken",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.006",
+      "title": "Kann ein Anliegen verständlich vortragen",
+      "stage": "erprobungsstufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.001",
+      "title": "Kann Lesestrategien zielgerichtet einsetzen",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.002",
+      "title": "Kann Medienformen einordnen",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.003",
+      "title": "Kann Informationen aus Medien auswerten",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.004",
+      "title": "Kann Risiken der Kommunikation im Internet einschätzen",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.005",
+      "title": "Kann Quellen prüfen",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.006",
+      "title": "Kann digitale Werkzeuge sinnvoll einsetzen",
+      "stage": "erprobungsstufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.007",
+      "title": "Kann Verbformen unterscheiden und ihre Wirkung beschreiben",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.008",
+      "title": "Kann komplexe Satzstrukturen untersuchen",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.009",
+      "title": "Kann Sprachvarianten erläutern",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.010",
+      "title": "Kann Synonyme und mehrdeutige Wörter gezielt einsetzen",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.011",
+      "title": "Kann Satzzeichen sicher setzen",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.012",
+      "title": "Kann einen Text so überarbeiten, dass er schlüssig zusammenhängt",
+      "stage": "erste-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.007",
+      "title": "Kann Inhalt, Form und Wirkung eines Textes aufeinander beziehen",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.008",
+      "title": "Kann Merkmale von Gattungen unterscheiden",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.009",
+      "title": "Kann Figuren, Erzählperspektive und Handlung deuten",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.010",
+      "title": "Kann sprachliche Bilder erklären",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.011",
+      "title": "Kann die eigene Lesart begründen",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.012",
+      "title": "Kann den Aufbau eines Sachtextes analysieren",
+      "stage": "erste-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.007",
+      "title": "Kann typische Gesprächsfehler erkennen",
+      "stage": "erste-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.008",
+      "title": "Kann Sprechweise und Körpersprache deuten",
+      "stage": "erste-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.009",
+      "title": "Kann die Wirkung digitaler Kommunikation reflektieren",
+      "stage": "erste-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.010",
+      "title": "Kann in Diskussionen den eigenen Standpunkt begründen",
+      "stage": "erste-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.011",
+      "title": "Kann sich ergebnisorientiert an Gesprächen beteiligen",
+      "stage": "erste-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.007",
+      "title": "Kann Leseergebnisse grafisch darstellen",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.008",
+      "title": "Kann die Funktionen verschiedener Medien vergleichen",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.009",
+      "title": "Kann Öffentlichkeit und Datenschutz im Netz einschätzen",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.010",
+      "title": "Kann einen Film analysieren",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.011",
+      "title": "Kann Werbung untersuchen",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.012",
+      "title": "Kann Quellen bewerten",
+      "stage": "erste-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.013",
+      "title": "Kann Fachwörter über ihre Wortbildung erschließen",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.014",
+      "title": "Kann rhetorische Figuren erkennen",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.015",
+      "title": "Kann Sprachstile und diskriminierende Sprache beurteilen",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.016",
+      "title": "Kann Sprachwandel erklären",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.017",
+      "title": "Kann gesprochene und geschriebene Sprache vergleichend bewerten",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.sprache.018",
+      "title": "Kann Mehrsprachigkeit einordnen",
+      "stage": "zweite-stufe",
+      "area": "sprache",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Sprache",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.013",
+      "title": "Kann Thema und Deutung eines Textes mit Hintergrundwissen entwickeln",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.014",
+      "title": "Kann den Zusammenhang von Form und Inhalt analysieren",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.015",
+      "title": "Kann Konflikte und Handlungsaufbau erläutern",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.016",
+      "title": "Kann Texte miteinander vergleichen",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.017",
+      "title": "Kann benennen, wo ein Text verschiedene Deutungen zulässt",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.texte.018",
+      "title": "Kann Sachtexte bewerten",
+      "stage": "zweite-stufe",
+      "area": "texte",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Texte",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.012",
+      "title": "Kann Sachebene und Beziehungsebene trennen",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.013",
+      "title": "Kann Gesprächsstrategien erkennen",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.014",
+      "title": "Kann das eigene Gesprächsverhalten an Ziele anpassen",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.015",
+      "title": "Kann Rollen wie die Moderation übernehmen",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.016",
+      "title": "Kann ein passendes Sprachregister wählen",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.kommunikation.017",
+      "title": "Kann sich in Bewerbungssituationen angemessen äußern",
+      "stage": "zweite-stufe",
+      "area": "kommunikation",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Kommunikation",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.013",
+      "title": "Kann Suchmaschinen und soziale Medien analysieren",
+      "stage": "zweite-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.014",
+      "title": "Kann Chancen und Risiken des Internets benennen",
+      "stage": "zweite-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.015",
+      "title": "Kann erkennen, dass Medien Wirklichkeit gestalten",
+      "stage": "zweite-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.016",
+      "title": "Kann Quellen kritisch auswählen",
+      "stage": "zweite-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Medien",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.deutsch.medien.017",
+      "title": "Kann Zitierregeln und Rechte beachten",
+      "stage": "zweite-stufe",
+      "area": "medien",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Medien",
+      "status": "aktiv"
+    }
+  ]
+}

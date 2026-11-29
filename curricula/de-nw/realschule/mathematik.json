@@ -1,0 +1,534 @@
+{
+  "id": "de-nw.rs.mathematik",
+  "packageId": "de-nw",
+  "schoolType": "realschule",
+  "subject": "mathematik",
+  "name": "Mathematik",
+  "source": {
+    "title": "Kernlehrplan Mathematik für die Sekundarstufe I, Realschule (Heft 3302)",
+    "url": "https://www.qua-lis.nrw.de/system/files/media/document/file/rs_m_klp_2022_06_17.pdf",
+    "officialVersion": "Runderlass vom 02.06.2022"
+  },
+  "review": {
+    "status": "geprueft",
+    "note": "Stufen, Inhaltsfelder und Lernziele gegen den amtlichen Kernlehrplan gelesen.",
+    "checkedOn": "2026-11-29"
+  },
+  "stages": [
+    {
+      "id": "klasse-5-6",
+      "name": "Doppeljahrgangsstufe 5/6",
+      "grades": [5, 6]
+    },
+    {
+      "id": "klasse-7-8",
+      "name": "Doppeljahrgangsstufe 7/8",
+      "grades": [7, 8]
+    },
+    {
+      "id": "klasse-9-10",
+      "name": "Doppeljahrgangsstufe 9/10",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [
+    {
+      "id": "arithmetik-algebra",
+      "name": "Arithmetik/Algebra"
+    },
+    {
+      "id": "funktionen",
+      "name": "Funktionen"
+    },
+    {
+      "id": "geometrie",
+      "name": "Geometrie"
+    },
+    {
+      "id": "stochastik",
+      "name": "Stochastik"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.001",
+      "title": "Kann einfache Aufgaben sicher im Kopf rechnen",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.002",
+      "title": "Kann Brüche addieren und subtrahieren",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.003",
+      "title": "Kann mit Dezimalzahlen in den Grundrechenarten rechnen",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.004",
+      "title": "Kann Teilbarkeitsregeln anwenden",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.005",
+      "title": "Kann einfache Terme mit Variablen aufstellen und berechnen",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.006",
+      "title": "Kann Größen in andere Einheiten umrechnen",
+      "stage": "klasse-5-6",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.001",
+      "title": "Kann Zusammenhänge aus Tabellen und Diagrammen ablesen und beschreiben",
+      "stage": "klasse-5-6",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.002",
+      "title": "Kann Zahlenfolgen fortsetzen und ihre Regel beschreiben",
+      "stage": "klasse-5-6",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.003",
+      "title": "Kann mit Maßstäben rechnen",
+      "stage": "klasse-5-6",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.001",
+      "title": "Kann Dreiecke und Vierecke nach ihren Eigenschaften ordnen",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.002",
+      "title": "Kann Umfang und Flächeninhalt einfacher Figuren berechnen",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.003",
+      "title": "Kann Netze und Schrägbilder von Quadern zeichnen",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.004",
+      "title": "Kann das Volumen von Quadern berechnen",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.005",
+      "title": "Kann Figuren verschieben und spiegeln",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.006",
+      "title": "Kann Winkel messen",
+      "stage": "klasse-5-6",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.001",
+      "title": "Kann Daten erheben und in Strichlisten festhalten",
+      "stage": "klasse-5-6",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.002",
+      "title": "Kann Häufigkeiten bestimmen",
+      "stage": "klasse-5-6",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.003",
+      "title": "Kann Mittelwert und Median berechnen",
+      "stage": "klasse-5-6",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.004",
+      "title": "Kann Diagramme lesen",
+      "stage": "klasse-5-6",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 5/6 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.007",
+      "title": "Kann Brüche multiplizieren und dividieren",
+      "stage": "klasse-7-8",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.008",
+      "title": "Kann mit rationalen Zahlen rechnen",
+      "stage": "klasse-7-8",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.009",
+      "title": "Kann Vorzeichenregeln anwenden",
+      "stage": "klasse-7-8",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.010",
+      "title": "Kann die binomischen Formeln anwenden",
+      "stage": "klasse-7-8",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.011",
+      "title": "Kann lineare Gleichungen lösen",
+      "stage": "klasse-7-8",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.004",
+      "title": "Kann proportionale und antiproportionale Zuordnungen unterscheiden",
+      "stage": "klasse-7-8",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.005",
+      "title": "Kann den Dreisatz anwenden",
+      "stage": "klasse-7-8",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.006",
+      "title": "Kann lineare Zuordnungen darstellen und deuten",
+      "stage": "klasse-7-8",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.007",
+      "title": "Kann Prozentwert, Grundwert und Prozentsatz berechnen",
+      "stage": "klasse-7-8",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.008",
+      "title": "Kann Zinsen berechnen",
+      "stage": "klasse-7-8",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.007",
+      "title": "Kann Winkelsätze anwenden",
+      "stage": "klasse-7-8",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.008",
+      "title": "Kann Umfang und Flächeninhalt von Dreiecken und Vierecken berechnen",
+      "stage": "klasse-7-8",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.009",
+      "title": "Kann das Volumen von Prismen berechnen",
+      "stage": "klasse-7-8",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.010",
+      "title": "Kann geometrische Figuren konstruieren",
+      "stage": "klasse-7-8",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.011",
+      "title": "Kann den Satz des Thales anwenden",
+      "stage": "klasse-7-8",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.005",
+      "title": "Kann Wahrscheinlichkeiten bei gleich wahrscheinlichen Ergebnissen berechnen",
+      "stage": "klasse-7-8",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.006",
+      "title": "Kann Wahrscheinlichkeiten mit relativen Häufigkeiten schätzen",
+      "stage": "klasse-7-8",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.007",
+      "title": "Kann Zufallsversuche simulieren",
+      "stage": "klasse-7-8",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.008",
+      "title": "Kann Quartile bestimmen und Boxplots lesen",
+      "stage": "klasse-7-8",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 7/8 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.012",
+      "title": "Kann mit Potenzen rechnen und Potenzgesetze anwenden",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.013",
+      "title": "Kann mit Wurzeln rechnen",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.014",
+      "title": "Kann rationale und irrationale Zahlen unterscheiden",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.015",
+      "title": "Kann quadratische Gleichungen lösen",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.016",
+      "title": "Kann lineare Gleichungssysteme lösen",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.arithmetik-algebra.017",
+      "title": "Kann einfache Exponentialgleichungen lösen, auch durch Logarithmieren",
+      "stage": "klasse-9-10",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.009",
+      "title": "Kann lineare Funktionen darstellen und deuten",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.010",
+      "title": "Kann quadratische Funktionen darstellen und den Scheitelpunkt bestimmen",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.011",
+      "title": "Kann Nullstellen von Funktionen bestimmen",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.012",
+      "title": "Kann erklären, wie Parameter einen Funktionsgraphen verändern",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.013",
+      "title": "Kann Wachstum mit Exponentialfunktionen beschreiben",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.funktionen.014",
+      "title": "Kann periodische Vorgänge mit der Sinusfunktion beschreiben",
+      "stage": "klasse-9-10",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.012",
+      "title": "Kann Maßstab und Ähnlichkeit zum Berechnen nutzen",
+      "stage": "klasse-9-10",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.013",
+      "title": "Kann Umfang und Flächeninhalt von Kreisen und Kreisausschnitten berechnen",
+      "stage": "klasse-9-10",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.014",
+      "title": "Kann Oberfläche und Volumen zusammengesetzter Körper berechnen",
+      "stage": "klasse-9-10",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.015",
+      "title": "Kann den Satz des Pythagoras anwenden",
+      "stage": "klasse-9-10",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.geometrie.016",
+      "title": "Kann mit Sinus, Kosinus und Tangens Seiten und Winkel berechnen",
+      "stage": "klasse-9-10",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.009",
+      "title": "Kann eine Datenerhebung planen",
+      "stage": "klasse-9-10",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.010",
+      "title": "Kann irreführende Darstellungen in Grafiken erkennen",
+      "stage": "klasse-9-10",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.011",
+      "title": "Kann Baumdiagramme zeichnen und die Pfadregeln anwenden",
+      "stage": "klasse-9-10",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.012",
+      "title": "Kann einfache Abzählaufgaben systematisch lösen",
+      "stage": "klasse-9-10",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.rs.mathematik.stochastik.013",
+      "title": "Kann mit einer Vierfeldertafel bedingte Wahrscheinlichkeiten bestimmen",
+      "stage": "klasse-9-10",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen Doppeljahrgangsstufe 9/10 – Stochastik",
+      "status": "aktiv"
+    }
+  ]
+}

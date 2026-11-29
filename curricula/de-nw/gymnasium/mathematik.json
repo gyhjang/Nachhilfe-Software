@@ -1,0 +1,565 @@
+{
+  "id": "de-nw.gym.mathematik",
+  "packageId": "de-nw",
+  "schoolType": "gymnasium",
+  "subject": "mathematik",
+  "name": "Mathematik",
+  "source": {
+    "title": "Kernlehrplan Mathematik für die Sekundarstufe I, Gymnasium (Heft 3401)",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "Runderlass vom 23.06.2019"
+  },
+  "review": {
+    "status": "offen",
+    "note": "Noch nicht gegen den amtlichen Kernlehrplan gegengelesen: Das Dokument war beim Erstellen nicht abrufbar. Die Lernziele folgen dem üblichen Stoff der Stufe und können in der Zuordnung abweichen."
+  },
+  "stages": [
+    {
+      "id": "erprobungsstufe",
+      "name": "Erprobungsstufe (Klassen 5 und 6)",
+      "grades": [5, 6]
+    },
+    {
+      "id": "erste-stufe",
+      "name": "Erste Stufe (Klassen 7 und 8)",
+      "grades": [7, 8]
+    },
+    {
+      "id": "zweite-stufe",
+      "name": "Zweite Stufe (Klassen 9 und 10)",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [
+    {
+      "id": "arithmetik-algebra",
+      "name": "Arithmetik/Algebra"
+    },
+    {
+      "id": "funktionen",
+      "name": "Funktionen"
+    },
+    {
+      "id": "geometrie",
+      "name": "Geometrie"
+    },
+    {
+      "id": "stochastik",
+      "name": "Stochastik"
+    }
+  ],
+  "goals": [
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.001",
+      "title": "Kann mit natürlichen Zahlen sicher in allen vier Grundrechenarten rechnen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.002",
+      "title": "Kann Rechengesetze nutzen, um vorteilhaft zu rechnen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.003",
+      "title": "Kann Teiler, Vielfache und Primzahlen bestimmen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.004",
+      "title": "Kann negative Zahlen an der Zahlengeraden darstellen und ordnen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.005",
+      "title": "Kann Brüche darstellen, vergleichen, kürzen und erweitern",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.006",
+      "title": "Kann Brüche addieren, subtrahieren, multiplizieren und dividieren",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.007",
+      "title": "Kann mit Dezimalzahlen rechnen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.008",
+      "title": "Kann runden und Ergebnisse überschlagen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.009",
+      "title": "Kann einfache Terme mit Variablen aufstellen und berechnen",
+      "stage": "erprobungsstufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.001",
+      "title": "Kann Zusammenhänge aus Tabellen und Diagrammen ablesen und beschreiben",
+      "stage": "erprobungsstufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.002",
+      "title": "Kann Muster und Zahlenfolgen fortsetzen und beschreiben",
+      "stage": "erprobungsstufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.003",
+      "title": "Kann mit Maßstäben rechnen",
+      "stage": "erprobungsstufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.001",
+      "title": "Kann Strecken, Geraden, parallele und senkrechte Linien erkennen und zeichnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.002",
+      "title": "Kann Punkte im Koordinatensystem eintragen und ablesen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.003",
+      "title": "Kann Winkel messen und zeichnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.004",
+      "title": "Kann Vierecke und Dreiecke nach ihren Eigenschaften ordnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.005",
+      "title": "Kann Umfang und Flächeninhalt von Rechtecken berechnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.006",
+      "title": "Kann Netze und Schrägbilder von Quadern zeichnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.007",
+      "title": "Kann Oberfläche und Volumen von Quadern berechnen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.008",
+      "title": "Kann Figuren spiegeln und verschieben und Symmetrien erkennen",
+      "stage": "erprobungsstufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.001",
+      "title": "Kann Daten erheben und in Strichlisten und Tabellen festhalten",
+      "stage": "erprobungsstufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.002",
+      "title": "Kann absolute und relative Häufigkeiten bestimmen",
+      "stage": "erprobungsstufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.003",
+      "title": "Kann Säulen- und Kreisdiagramme lesen und zeichnen",
+      "stage": "erprobungsstufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.004",
+      "title": "Kann arithmetisches Mittel und Median berechnen",
+      "stage": "erprobungsstufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Erprobungsstufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.010",
+      "title": "Kann mit rationalen Zahlen rechnen",
+      "stage": "erste-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.011",
+      "title": "Kann Terme zusammenfassen, ausmultiplizieren und ausklammern",
+      "stage": "erste-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.012",
+      "title": "Kann die binomischen Formeln anwenden",
+      "stage": "erste-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.013",
+      "title": "Kann lineare Gleichungen lösen",
+      "stage": "erste-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.014",
+      "title": "Kann lineare Gleichungssysteme lösen",
+      "stage": "erste-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.004",
+      "title": "Kann proportionale und antiproportionale Zuordnungen unterscheiden",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.005",
+      "title": "Kann den Dreisatz anwenden",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.006",
+      "title": "Kann Prozentwert, Grundwert und Prozentsatz berechnen",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.007",
+      "title": "Kann Zinsen berechnen",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.008",
+      "title": "Kann lineare Funktionen mit Tabelle, Graph und Term darstellen",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.009",
+      "title": "Kann Steigung und Achsenabschnitt einer linearen Funktion deuten",
+      "stage": "erste-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.009",
+      "title": "Kann Winkelsätze anwenden",
+      "stage": "erste-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.010",
+      "title": "Kann Dreiecke konstruieren und Kongruenzsätze nutzen",
+      "stage": "erste-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.011",
+      "title": "Kann den Satz des Thales anwenden",
+      "stage": "erste-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.012",
+      "title": "Kann Flächeninhalte von Dreiecken und Vierecken berechnen",
+      "stage": "erste-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.013",
+      "title": "Kann Oberfläche und Volumen von Prismen berechnen",
+      "stage": "erste-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.005",
+      "title": "Kann Wahrscheinlichkeiten bei gleich wahrscheinlichen Ergebnissen berechnen",
+      "stage": "erste-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.006",
+      "title": "Kann Wahrscheinlichkeiten mit relativen Häufigkeiten schätzen",
+      "stage": "erste-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.007",
+      "title": "Kann Baumdiagramme zeichnen und die Pfadregeln anwenden",
+      "stage": "erste-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.008",
+      "title": "Kann Boxplots lesen und zeichnen",
+      "stage": "erste-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, erste Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.015",
+      "title": "Kann mit Quadratwurzeln rechnen",
+      "stage": "zweite-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.016",
+      "title": "Kann rationale und irrationale Zahlen unterscheiden",
+      "stage": "zweite-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.017",
+      "title": "Kann mit Potenzen rechnen und Potenzgesetze anwenden",
+      "stage": "zweite-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.018",
+      "title": "Kann quadratische Gleichungen lösen",
+      "stage": "zweite-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.arithmetik-algebra.019",
+      "title": "Kann einfache Exponentialgleichungen lösen",
+      "stage": "zweite-stufe",
+      "area": "arithmetik-algebra",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Arithmetik/Algebra",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.010",
+      "title": "Kann quadratische Funktionen darstellen und den Scheitelpunkt bestimmen",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.011",
+      "title": "Kann Nullstellen quadratischer Funktionen berechnen",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.012",
+      "title": "Kann erklären, wie Parameter einen Funktionsgraphen verändern",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.013",
+      "title": "Kann lineares und exponentielles Wachstum unterscheiden",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.014",
+      "title": "Kann Wachstum mit Exponentialfunktionen beschreiben",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.funktionen.015",
+      "title": "Kann periodische Vorgänge mit der Sinusfunktion beschreiben",
+      "stage": "zweite-stufe",
+      "area": "funktionen",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Funktionen",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.014",
+      "title": "Kann Ähnlichkeit und Strahlensätze zum Berechnen nutzen",
+      "stage": "zweite-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.015",
+      "title": "Kann den Satz des Pythagoras anwenden",
+      "stage": "zweite-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.016",
+      "title": "Kann mit Sinus, Kosinus und Tangens Seiten und Winkel berechnen",
+      "stage": "zweite-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.017",
+      "title": "Kann Umfang und Flächeninhalt von Kreisen berechnen",
+      "stage": "zweite-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.geometrie.018",
+      "title": "Kann Oberfläche und Volumen von Zylinder, Pyramide, Kegel und Kugel berechnen",
+      "stage": "zweite-stufe",
+      "area": "geometrie",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Geometrie",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.009",
+      "title": "Kann mehrstufige Zufallsversuche mit Baumdiagrammen auswerten",
+      "stage": "zweite-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.010",
+      "title": "Kann eine Vierfeldertafel aufstellen und auswerten",
+      "stage": "zweite-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.011",
+      "title": "Kann bedingte Wahrscheinlichkeiten bestimmen",
+      "stage": "zweite-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Stochastik",
+      "status": "aktiv"
+    },
+    {
+      "id": "de-nw.gym.mathematik.stochastik.012",
+      "title": "Kann irreführende statistische Darstellungen erkennen",
+      "stage": "zweite-stufe",
+      "area": "stochastik",
+      "section": "Kompetenzerwartungen bis zum Ende der Sekundarstufe I, zweite Stufe – Stochastik",
+      "status": "aktiv"
+    }
+  ]
+}

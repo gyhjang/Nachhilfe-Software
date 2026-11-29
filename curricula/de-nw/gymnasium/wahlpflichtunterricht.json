@@ -1,0 +1,25 @@
+{
+  "id": "de-nw.gym.wahlpflichtunterricht",
+  "packageId": "de-nw",
+  "schoolType": "gymnasium",
+  "subject": "wahlpflichtunterricht",
+  "name": "Wahlpflichtunterricht",
+  "source": {
+    "title": "Lehrplannavigator NRW, Gymnasium (G9)",
+    "url": "https://www.lehrplannavigator.nrw.de",
+    "officialVersion": "siehe Lehrplannavigator"
+  },
+  "review": {
+    "status": "offen",
+    "note": "Gerüst ohne Lernziele. Die Stufen sind Klassenbänder und keine amtliche Gliederung."
+  },
+  "stages": [
+    {
+      "id": "klasse-9-10",
+      "name": "Klassen 9 und 10",
+      "grades": [9, 10]
+    }
+  ],
+  "areas": [],
+  "goals": []
+}
