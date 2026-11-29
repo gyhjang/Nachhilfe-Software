@@ -2,7 +2,7 @@
 
 **Open-Source-Lernbegleitung für Nachhilfe.** Lernspur zeigt den Lehrplan eines Kindes als Liste von Lernzielen und hält fest, was das Kind davon schon kann, welche Noten es hat und was in den Stunden aufgefallen ist. Die App läuft im Browser, ohne Konto und ohne Server. Alle Daten bleiben auf dem eigenen Gerät.
 
-> **Stand:** Konzept und Projektgrundlage stehen, die App wird gerade gebaut. Den Fortschritt zeigt der [Fahrplan](docs/fahrplan.md). „Lernspur“ ist ein Arbeitstitel.
+> **Stand:** Konzept und Grundgerüst stehen (Phase 1 von 12), die Funktionen werden gerade gebaut. Die App ist noch nicht nutzbar. Den Fortschritt zeigt der [Fahrplan](docs/fahrplan.md).
 
 ## Für wen ist das?
 
@@ -68,6 +68,18 @@ Mehr dazu in der [Architektur](docs/architektur.md).
 | [Architektur](docs/architektur.md) | Technik, Schichten, Sicherung, Qualitätssicherung |
 | [Datenschutz](docs/datenschutz.md) | Was die App sicherstellt und was bei den Nutzern bleibt |
 | [Fahrplan](docs/fahrplan.md) | Bauphasen und aktueller Stand |
+
+## Lokal starten
+
+Voraussetzung ist Node.js ab Version 22. Die Browsertests nutzen ein installiertes Google Chrome.
+
+```bash
+git clone https://github.com/gyhjang/Nachhilfe-Software.git
+cd Nachhilfe-Software
+npm install
+npm run dev      # App im Browser starten
+npm run check    # alle Prüfungen: Stil, Typen, Tests, Lehrplan, Bau, Browsertests
+```
 
 ## Mitmachen
 

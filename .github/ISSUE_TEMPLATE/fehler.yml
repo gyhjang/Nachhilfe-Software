@@ -1,7 +1,7 @@
 name: Fehler melden
 description: Etwas funktioniert nicht so, wie es soll.
-title: "Fehler: "
-labels: ["fehler"]
+title: 'Fehler: '
+labels: ['fehler']
 body:
   - type: markdown
     attributes:

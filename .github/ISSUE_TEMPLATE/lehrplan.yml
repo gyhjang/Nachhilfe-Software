@@ -1,7 +1,7 @@
 name: Lehrplan-Beitrag oder Korrektur
 description: Lernziele ergänzen, einen Fehler im Lehrplan melden oder ein weiteres Bundesland vorschlagen.
-title: "Lehrplan: "
-labels: ["lehrplan"]
+title: 'Lehrplan: '
+labels: ['lehrplan']
 body:
   - type: markdown
     attributes:

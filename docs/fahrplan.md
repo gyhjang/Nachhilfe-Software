@@ -5,7 +5,7 @@ Version 1 entsteht in zwölf Phasen; jede endet mit grünen Prüfungen und einem
 ## Stand
 
 - [x] Konzept und Projektgrundlage (Dokumentation, Lizenzen, Beitragsregeln, Vorlagen)
-- [ ] 1. Grundgerüst
+- [x] 1. Grundgerüst
 - [ ] 2. Datenmodell und Speicher
 - [ ] 3. Lehrplan-Format
 - [ ] 4. NRW-Paket
@@ -20,7 +20,7 @@ Version 1 entsteht in zwölf Phasen; jede endet mit grünen Prüfungen und einem
 
 ## Phasen
 
-1. **Grundgerüst:** Projekt einrichten, Prüfbefehle, automatische Prüfungen auf GitHub, leere App mit Navigation.
+1. **Grundgerüst:** Projekt einrichten, Prüfbefehle, automatische Prüfungen auf GitHub, leere App mit Navigation. Die Veröffentlichung über GitHub Pages folgt in Phase 12.
 2. **Datenmodell und Speicher:** Prüfregeln, Datenbank mit Versionierung, Datenzugriff mit Tests.
 3. **Lehrplan-Format:** Formatbeschreibung, Prüfskript, Laden der Pakete in der App.
 4. **NRW-Paket:** Fächer, Stufen und Bereiche für alle drei Schulformen; Lernziele für Deutsch, Mathematik und Englisch, jedes mit Quelle und gegen den amtlichen Lehrplan geprüft.

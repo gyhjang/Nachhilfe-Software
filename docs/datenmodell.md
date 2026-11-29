@@ -56,7 +56,7 @@ Die Stufen sind zusätzlich mit Symbol und Text gekennzeichnet, damit sie nicht 
 
 ## Noten
 
-- Skala 1 bis 6 mit Tendenz plus oder minus. Für den Durchschnitt zählt die Tendenz 0,3: Eine 2+ rechnet als 1,7, eine 2− als 2,3.
+- Skala 1 bis 6 mit Tendenz plus oder minus. Für den Durchschnitt zählt die Tendenz 0,3: Eine 2+ rechnet als 1,7, eine 2− als 2,3. Eine 1+ rechnet als 0,7; eine 6− gibt es nicht, sie zählt als 6.
 - Jede Note hat ein Gewicht, voreingestellt 1. Der Durchschnitt je Fach ist gewichtet und lässt sich auf ein Halbjahr eingrenzen.
 - Zeugnisnoten werden angezeigt, fließen aber nicht in den Durchschnitt ein.
 - In den Klassen 1 und 2 ist die Noteneingabe standardmäßig aus, weil die Schuleingangsphase in NRW ohne Noten bewertet wird ([Ausbildungsordnung Grundschule, § 5](https://recht.nrw.de/system/files/BH/7748-25759.htm)). Sie lässt sich pro Kind einschalten. Stattdessen gibt es dort eine kurze Einschätzung in Worten.

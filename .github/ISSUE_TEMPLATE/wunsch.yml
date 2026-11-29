@@ -1,7 +1,7 @@
 name: Wunsch oder Idee
 description: Eine neue Funktion oder eine Verbesserung vorschlagen.
-title: "Wunsch: "
-labels: ["wunsch"]
+title: 'Wunsch: '
+labels: ['wunsch']
 body:
   - type: textarea
     id: situation
