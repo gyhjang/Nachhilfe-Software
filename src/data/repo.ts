@@ -124,7 +124,8 @@ export function createRepo(database: LernspurDb = defaultDb, options: RepoOption
       note: note ?? existing?.note ?? '',
     });
     await database.mastery.put(record);
-    if (existing?.level !== level) {
+    // A first entry on "offen" (for example a note only) is not a change.
+    if ((existing?.level ?? 'offen') !== level) {
       await database.masteryHistory.add(
         masteryHistorySchema.parse({
           id: newId(),

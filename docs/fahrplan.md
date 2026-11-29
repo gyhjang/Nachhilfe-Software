@@ -9,13 +9,13 @@ Version 1 entsteht in zwölf Phasen; jede endet mit grünen Prüfungen und einem
 - [x] 2. Datenmodell und Speicher
 - [x] 3. Lehrplan-Format
 - [x] 4. NRW-Paket
-- [ ] 5. Kinder und Gruppen
-- [ ] 6. Lernstand
-- [ ] 7. Noten
-- [ ] 8. Stunden und Notizen
-- [ ] 9. Startseite und Bericht
-- [ ] 10. Sicherung
-- [ ] 11. Feinschliff
+- [x] 5. Kinder und Gruppen
+- [x] 6. Lernstand
+- [x] 7. Noten
+- [x] 8. Stunden und Notizen
+- [x] 9. Startseite und Bericht
+- [x] 10. Sicherung
+- [x] 11. Feinschliff
 - [ ] 12. Dokumentation und Abnahme
 
 ## Phasen

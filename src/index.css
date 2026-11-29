@@ -1,7 +1,14 @@
 @import 'tailwindcss';
 
+/* Dark mode follows the `dark` class on <html>, set in src/app/theme.ts. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
+}
+
+:root.dark {
+  color-scheme: dark;
 }
 
 body {
@@ -11,4 +18,10 @@ body {
 /* Visible keyboard focus everywhere (WCAG 2.2 AA). */
 :focus-visible {
   @apply outline-2 outline-offset-2 outline-teal-700 dark:outline-teal-300;
+}
+
+@media print {
+  body {
+    @apply bg-white text-black;
+  }
 }

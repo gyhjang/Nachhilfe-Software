@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { t } from '../i18n/de';
 
 const navItems = [
@@ -16,6 +16,9 @@ function navLinkClass({ isActive }: { isActive: boolean }): string {
 }
 
 export function AppShell() {
+  const { pathname } = useLocation();
+  // The children area also covers the pages of a single child.
+  const inChildren = pathname === '/' || pathname.startsWith('/kind');
   return (
     <div className="mx-auto flex min-h-dvh max-w-5xl flex-col px-4">
       <a
@@ -24,7 +27,7 @@ export function AppShell() {
       >
         {t.app.skipToContent}
       </a>
-      <header className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-stone-200 py-3 dark:border-stone-800">
+      <header className="print:hidden flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-stone-200 py-3 dark:border-stone-800">
         <p className="text-lg font-semibold">
           {t.app.name}{' '}
           <span className="hidden text-sm font-normal text-stone-600 sm:inline dark:text-stone-400">
@@ -35,7 +38,13 @@ export function AppShell() {
           <ul className="flex flex-wrap gap-1">
             {navItems.map((item) => (
               <li key={item.to}>
-                <NavLink to={item.to} end={item.end} className={navLinkClass}>
+                <NavLink
+                  to={item.to}
+                  end={item.end}
+                  className={({ isActive }) =>
+                    navLinkClass({ isActive: item.to === '/' ? inChildren : isActive })
+                  }
+                >
                   {item.label}
                 </NavLink>
               </li>

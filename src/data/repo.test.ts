@@ -168,6 +168,16 @@ describe('mastery', () => {
     ]);
   });
 
+  it('stores a note on an open goal without logging a change', async () => {
+    const child = await repo.saveChild(childDraft());
+    await repo.setMastery(child.id, 'goal-9', 'offen', 'Braucht noch Material');
+    expect((await repo.listMastery(child.id))[0]).toMatchObject({
+      level: 'offen',
+      note: 'Braucht noch Material',
+    });
+    expect(await repo.listMasteryHistory(child.id)).toHaveLength(0);
+  });
+
   it('applies ratings given in a session', async () => {
     const child = await repo.saveChild(childDraft());
     await repo.saveSession(
