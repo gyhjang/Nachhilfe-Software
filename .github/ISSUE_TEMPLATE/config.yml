@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Sicherheitslücke vertraulich melden
+    url: https://github.com/gyhjang/Nachhilfe-Software/security/advisories/new
+    about: Bitte Sicherheitslücken nicht als öffentliches Thema melden.
+  - name: Dokumentation
+    url: https://github.com/gyhjang/Nachhilfe-Software/tree/main/docs
+    about: Konzept, Lehrplan-Format, Datenmodell, Architektur und Datenschutz.

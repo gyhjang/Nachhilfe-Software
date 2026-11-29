@@ -1,0 +1,50 @@
+name: Lehrplan-Beitrag oder Korrektur
+description: Lernziele ergänzen, einen Fehler im Lehrplan melden oder ein weiteres Bundesland vorschlagen.
+title: "Lehrplan: "
+labels: ["lehrplan"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke. Die Regeln für Lernziele stehen in [docs/lehrplan.md](https://github.com/gyhjang/Nachhilfe-Software/blob/main/docs/lehrplan.md). Bitte eigene Worte verwenden und keine amtlichen Texte kopieren.
+  - type: dropdown
+    id: art
+    attributes:
+      label: Worum geht es?
+      options:
+        - Ein Lernziel ist falsch oder ungenau
+        - Lernziele für ein Fach ergänzen
+        - Ein weiteres Bundesland beitragen
+        - Der amtliche Lehrplan hat sich geändert
+    validations:
+      required: true
+  - type: input
+    id: ort
+    attributes:
+      label: Bundesland, Schulform, Fach und Stufe
+      placeholder: z. B. NRW, Realschule, Mathematik, Klassen 7 und 8
+    validations:
+      required: true
+  - type: textarea
+    id: inhalt
+    attributes:
+      label: Inhalt
+      description: Bei Korrekturen bitte die Kennung des Lernziels nennen. Bei neuen Lernzielen eine Zeile pro Lernziel, jeweils mit Bereich.
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Amtliche Quelle
+      description: Titel, Abschnitt und Link des amtlichen Lehrplans.
+    validations:
+      required: true
+  - type: checkboxes
+    id: bestaetigung
+    attributes:
+      label: Bestätigung
+      options:
+        - label: Die Lernziele sind in eigenen Worten formuliert.
+          required: true
+        - label: Ich bin einverstanden, dass der Beitrag unter CC BY 4.0 veröffentlicht wird.
+          required: true

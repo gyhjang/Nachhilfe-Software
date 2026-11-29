@@ -1,0 +1,36 @@
+# Abhängigkeiten
+node_modules/
+
+# Bau-Ergebnisse
+dist/
+dev-dist/
+coverage/
+*.tsbuildinfo
+
+# Tests im Browser
+playwright-report/
+test-results/
+blob-report/
+
+# Lokale Umgebung
+.env
+.env.*
+!.env.example
+*.local
+
+# Protokolle
+*.log
+npm-debug.log*
+
+# Editoren und Betriebssystem
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Arbeitsdateien für autonome Läufe
+.goal/
+
+# Sicherungsdateien aus der App gehören nie ins Repo
+lernspur-sicherung-*.json

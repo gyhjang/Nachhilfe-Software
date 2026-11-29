@@ -1,0 +1,36 @@
+name: Wunsch oder Idee
+description: Eine neue Funktion oder eine Verbesserung vorschlagen.
+title: "Wunsch: "
+labels: ["wunsch"]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: In welcher Situation fehlt Ihnen etwas?
+      description: Beschreiben Sie den Alltag, nicht die Lösung. Zum Beispiel „Nach den Sommerferien muss ich bei allen Kindern die Klasse einzeln ändern.“
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Was würde helfen?
+    validations:
+      required: true
+  - type: dropdown
+    id: rolle
+    attributes:
+      label: Wie nutzen Sie Lernspur?
+      options:
+        - Nachhilfe oder Lernbegleitung
+        - Lerninstitut
+        - Lehrkraft an einer Schule
+        - Eltern
+        - Entwicklung
+        - Noch gar nicht
+    validations:
+      required: true
+  - type: textarea
+    id: weiteres
+    attributes:
+      label: Weiteres
+      description: Alles, was sonst noch wichtig ist.
